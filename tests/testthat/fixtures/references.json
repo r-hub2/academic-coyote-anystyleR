@@ -1,0 +1,323 @@
+[
+  {
+    "author": [
+      {
+        "family": "Barro",
+        "given": "R.J."
+      },
+      {
+        "family": "Gordon",
+        "given": "D.B."
+      }
+    ],
+    "date": [
+      "1983"
+    ],
+    "title": [
+      "Rules, discretion and reputation in a model of monetary policy"
+    ],
+    "volume": [
+      "12"
+    ],
+    "pages": [
+      "101–121"
+    ],
+    "url": [
+      "https://doi.org/10.1016/0304-3932(83)90051-X."
+    ],
+    "type": "article-journal",
+    "container-title": [
+      "Journal of Monetary Economics"
+    ],
+    "issue": [
+      "1"
+    ],
+    "doi": [
+      "10.1016/0304-3932(83)90051-X."
+    ]
+  },
+  {
+    "author": [
+      {
+        "family": "MARTIN",
+        "given": "D.O.N.A.L.D."
+      }
+    ],
+    "title": [
+      "The Economics of Jury Conscription"
+    ],
+    "date": [
+      "July/Aug. 1972"
+    ],
+    "volume": [
+      "80"
+    ],
+    "pages": [
+      "680–702"
+    ],
+    "type": "article-journal",
+    "container-title": [
+      "J. Polit. Econ"
+    ],
+    "issue": [
+      "4"
+    ]
+  },
+  {
+    "author": [
+      {
+        "literal": "_."
+      }
+    ],
+    "title": [
+      "The Financial Firm: Production with Monetary and Nonmonetary Goods"
+    ],
+    "volume": [
+      "90"
+    ],
+    "date": [
+      "1982"
+    ],
+    "pages": [
+      "1–30"
+    ],
+    "type": "article-journal",
+    "container-title": [
+      "Journal of Political Economy"
+    ]
+  },
+  {
+    "author": [
+      {
+        "family": "W.C.",
+        "given": "Brainard"
+      },
+      {
+        "family": "J",
+        "given": "Tobin"
+      }
+    ],
+    "title": [
+      "On the internationalization of portfolios"
+    ],
+    "volume": [
+      "44"
+    ],
+    "type": "article-journal",
+    "container-title": [
+      "Oxford Economic Papers"
+    ],
+    "date": [
+      "1992"
+    ],
+    "pages": [
+      "433–565"
+    ]
+  },
+  {
+    "author": [
+      {
+        "family": "Smith",
+        "given": "J."
+      },
+      {
+        "family": "Doe",
+        "given": "A."
+      },
+      {
+        "others": true
+      }
+    ],
+    "date": [
+      "1985"
+    ],
+    "title": [
+      "On things"
+    ],
+    "volume": [
+      "LIV"
+    ],
+    "pages": [
+      "1145–64"
+    ],
+    "type": "article-journal",
+    "container-title": [
+      "Journal of Stuff"
+    ]
+  },
+  {
+    "author": [
+      {
+        "family": "England",
+        "given": "Bank",
+        "particle": "of"
+      }
+    ],
+    "date": [
+      "2015",
+      "2015-07"
+    ],
+    "title": [
+      "The Financial Policy Committee’s powers over housing tools’"
+    ],
+    "type": "article-journal",
+    "container-title": [
+      "Policy Statement"
+    ]
+  },
+  {
+    "title": [
+      "Committee on the Global Financial System",
+      "Improving the BIS international banking statistics’"
+    ],
+    "date": [
+      "2012",
+      "November"
+    ],
+    "volume": [],
+    "type": "article-journal",
+    "container-title": [
+      "CGFS Paper"
+    ],
+    "issue": [
+      "47"
+    ]
+  },
+  {
+    "author": [
+      {
+        "family": "Mody",
+        "given": "A."
+      },
+      {
+        "family": "Sandri",
+        "given": "D."
+      }
+    ],
+    "date": [
+      "2011"
+    ],
+    "title": [
+      "The Eurozone Crisis: How Banks and Sovereigns Came to be Joined at the Hip”"
+    ],
+    "volume": [
+      "11"
+    ],
+    "type": "article-journal",
+    "container-title": [
+      "IMF Working Papers"
+    ],
+    "issue": [
+      "269"
+    ]
+  },
+  {
+    "author": [
+      {
+        "family": "Draghi",
+        "given": "M."
+      }
+    ],
+    "date": [
+      "2012",
+      "November"
+    ],
+    "title": [
+      "The monetary policy of the European Central Bank and its transmission in the euro area”"
+    ],
+    "container-title": [
+      "speech at Università Bocconi"
+    ],
+    "location": [
+      "Milan"
+    ],
+    "type": "chapter"
+  },
+  {
+    "author": [
+      {
+        "family": "Corsetti",
+        "given": "G."
+      },
+      {
+        "family": "Pesenti",
+        "given": "P."
+      }
+    ],
+    "date": [
+      "2001"
+    ],
+    "title": [
+      "Welfare and macroeconomic interdependence”"
+    ],
+    "volume": [
+      "116"
+    ],
+    "pages": [
+      "421–445"
+    ],
+    "type": "article-journal",
+    "container-title": [
+      "Quarterly Journal of Economics"
+    ],
+    "issue": [
+      "ue 2"
+    ]
+  },
+  {
+    "editor": [
+      {
+        "family": "Spring",
+        "given": "D."
+      },
+      {
+        "family": "Spring",
+        "given": "E."
+      }
+    ],
+    "container-title": [
+      "Ecology and Religion in History"
+    ],
+    "location": [
+      "New York"
+    ],
+    "date": [
+      "1974"
+    ],
+    "type": "chapter"
+  },
+  {
+    "title": [
+      "The views expressed are those of the authors and do not necessarily"
+    ],
+    "type": null
+  },
+  {
+    "author": [
+      {
+        "family": "M.",
+        "given": "Brennan"
+      },
+      {
+        "family": "Y",
+        "given": "Xia"
+      }
+    ],
+    "title": [
+      "Stock price volatility and equity premium"
+    ],
+    "volume": [
+      "47 2"
+    ],
+    "date": [
+      "2001"
+    ],
+    "pages": [
+      "249–283"
+    ],
+    "type": "article-journal",
+    "container-title": [
+      "Journal of Monetary Economics"
+    ]
+  }
+]

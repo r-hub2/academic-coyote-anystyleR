@@ -1,0 +1,40 @@
+Type: Package
+Package: anystyleR
+Title: Find, Parse and Clean Bibliographic References with 'anystyle'
+Version: 0.1.0
+Authors@R: 
+    person("Aurélien", "Goutsmedt", , "aurelien.goutsmedt@ichec.be", role = c("cre", "aut", "cph"),
+           comment = c(ORCID = "0000-0002-3788-7237"))
+Description: Finds, parses and cleans bibliographic references in PDF and
+    text documents, for research on citations, bibliographies and the
+    circulation of ideas. It wraps the 'anystyle' command-line tool
+    <https://anystyle.io/>, which segments reference lists and splits each
+    reference into its fields, and returns tidy data frames. Cleaning rules,
+    checked against references whose fields are known, correct frequent
+    parsing errors (names, years, pages, volumes, DOIs) and handle grey
+    literature (institutional authors, working papers, speeches).
+License: MIT + file LICENSE
+URL: https://codeberg.org/agoutsmedt/anystyleR,
+        https://agoutsmedt.codeberg.page/anystyler/
+BugReports: https://codeberg.org/agoutsmedt/anystyleR/issues
+Imports: cli, dplyr (>= 1.1.0), jsonlite, lifecycle, rlang, stats,
+        stringi, stringr, tibble, tools, utils
+Depends: R (>= 4.1.0)
+SystemRequirements: Ruby and the 'anystyle-cli' gem
+        (<https://rubygems.org/gems/anystyle-cli>); 'pdftotext'
+        (Poppler) to read PDFs; pandoc (>= 2.11), alone or shipped with
+        Quarto or RStudio, for Word bibliographies; Quarto to build the
+        vignette
+Encoding: UTF-8
+Language: en-GB
+Roxygen: list(markdown = TRUE)
+Suggests: ggplot2, knitr, quarto, testthat (>= 3.0.0), withr
+VignetteBuilder: quarto
+Config/Needs/website: scales, tidyr
+Config/testthat/edition: 3
+Config/roxygen2/version: 8.1.2
+NeedsCompilation: no
+Packaged: 2026-12-30 10:08:52 UTC; agoutsmedt
+Author: Aurélien Goutsmedt [cre, aut, cph] (ORCID:
+    <https://orcid.org/0000-0002-3788-7237>)
+Maintainer: Aurélien Goutsmedt <aurelien.goutsmedt@ichec.be>

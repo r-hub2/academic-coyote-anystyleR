@@ -1,0 +1,870 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.10.18">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+<meta name="description" content="From the references of 64 papers and speeches to a citation dataset, with the checks to make on the way.">
+
+<title>What do central banks cite on climate change?</title>
+<style>
+
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+width: 0.8em;
+margin: 0 0.8em 0.2em -1em;  vertical-align: middle;
+}
+.display.math{display: block; text-align: center; margin: 0.5rem auto;}
+
+html { -webkit-text-size-adjust: 100%; }
+pre > code.sourceCode { white-space: pre; position: relative; }
+pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
+pre > code.sourceCode > span:empty { height: 1.2em; }
+.sourceCode { overflow: visible; }
+code.sourceCode > span { color: inherit; text-decoration: inherit; }
+div.sourceCode { margin: 1em 0; }
+pre.sourceCode { margin: 0; }
+@media screen {
+div.sourceCode { overflow: auto; }
+}
+@media print {
+pre > code.sourceCode { white-space: pre-wrap; }
+pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
+}
+pre.numberSource code
+{ counter-reset: source-line 0; }
+pre.numberSource code > span
+{ position: relative; left: -4em; counter-increment: source-line; }
+pre.numberSource code > span > a:first-child::before
+{ content: counter(source-line);
+position: relative; left: -1em; text-align: right; vertical-align: baseline;
+border: none; display: inline-block;
+-webkit-touch-callout: none; -webkit-user-select: none;
+-khtml-user-select: none; -moz-user-select: none;
+-ms-user-select: none; user-select: none;
+padding: 0 4px; width: 4em;
+}
+pre.numberSource { margin-left: 3em; padding-left: 4px; }
+div.sourceCode
+{ }
+@media screen {
+pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
+}
+</style>
+
+
+
+
+<style type="text/css">body {
+background-color: #fff;
+margin: 1em auto;
+max-width: 700px;
+overflow: visible;
+padding-left: 2em;
+padding-right: 2em;
+font-family: "Open Sans", "Helvetica Neue", Helvetica, Arial, sans-serif;
+font-size: 14px;
+line-height: 1.35;
+}
+table {
+margin: 1em auto;
+border-width: 1px;
+border-color: #DDDDDD;
+border-style: outset;
+border-collapse: collapse;
+}
+table th {
+border-width: 2px;
+padding: 5px;
+border-style: inset;
+}
+table td {
+border-width: 1px;
+border-style: inset;
+line-height: 18px;
+padding: 5px 5px;
+}
+table, table th, table td {
+border-left-style: none;
+border-right-style: none;
+}
+table thead, table tr.even {
+background-color: #f7f7f7;
+}
+p {
+margin: 0.5em 0;
+}
+blockquote {
+background-color: #f6f6f6;
+padding: 0.25em 0.75em;
+}
+hr {
+border-style: solid;
+border: none;
+border-top: 1px solid #777;
+margin: 28px 0;
+}
+dl {
+margin-left: 0;
+}
+dl dd {
+margin-bottom: 13px;
+margin-left: 13px;
+}
+dl dt {
+font-weight: bold;
+}
+ul {
+margin-top: 0;
+}
+ul li {
+list-style: circle outside;
+}
+ul ul {
+margin-bottom: 0;
+}
+pre, code {
+background-color: #f7f7f7;
+border-radius: 3px;
+color: #333;
+white-space: pre-wrap; 
+}
+pre {
+border-radius: 3px;
+margin: 5px 0px 10px 0px;
+padding: 10px;
+}
+pre:not([class]) {
+background-color: #f7f7f7;
+}
+code {
+font-family: Consolas, Monaco, 'Courier New', monospace;
+font-size: 85%;
+}
+p > code, li > code {
+padding: 2px 0px;
+}
+div.figure {
+text-align: center;
+}
+img {
+background-color: #FFFFFF;
+padding: 2px;
+border: 1px solid #DDDDDD;
+border-radius: 3px;
+border: 1px solid #CCCCCC;
+margin: 0 5px;
+}
+h1 {
+margin-top: 0;
+font-size: 35px;
+line-height: 40px;
+}
+h2 {
+border-bottom: 4px solid #f7f7f7;
+padding-top: 10px;
+padding-bottom: 2px;
+font-size: 145%;
+}
+h3 {
+border-bottom: 2px solid #f7f7f7;
+padding-top: 10px;
+font-size: 120%;
+}
+h4 {
+border-bottom: 1px solid #f7f7f7;
+margin-left: 8px;
+font-size: 105%;
+}
+h5, h6 {
+border-bottom: 1px solid #ccc;
+font-size: 105%;
+}
+a {
+color: #0033dd;
+text-decoration: none;
+}
+a:hover {
+color: #6666ff; }
+a:visited {
+color: #800080; }
+a:visited:hover {
+color: #BB00BB; }
+a[href^="http:"] {
+text-decoration: underline; }
+a[href^="https:"] {
+text-decoration: underline; }
+</style>
+</head>
+
+<body>
+
+
+<header id="title-block-header">
+<h1 class="title">What do central banks cite on climate change?</h1>
+
+</header>
+
+
+<p>Central banks publish research papers and give speeches, and both cite. What do they rely on when they speak of climate change: journal articles, their own reports, or the publications of other institutions? Citation indexes cannot tell. They cover little of what central banks publish, and poorly what they cite: working papers, reports, speeches.</p>
+<p>anystyleR is made for this kind of question. This vignette goes from printed references to a citation dataset in five steps: parse, clean, check, describe and match. It shows at each step what can go wrong.</p>
+<h2 id="the-data">The data</h2>
+<p>The package holds the references of 64 documents published between 2015 and 2025 by the European Central Bank, the Bank of England and the Federal Reserve, whose titles name climate change or a close theme (carbon, net zero, green finance).</p>
+<div class="cell" data-original.code="[&quot;library(anystyleR)&quot;,&quot;library(dplyr)&quot;,&quot;&quot;,&quot;file &lt;- system.file(&quot;extdata&quot;, &quot;central_bank_climate.rds&quot;, package = &quot;anystyleR&quot;)&quot;,&quot;climate &lt;- readRDS(file)&quot;,&quot;documents &lt;- climate$documents&quot;,&quot;&quot;,&quot;documents |&gt;&quot;,&quot;  count(bank, kind, name = &quot;documents&quot;) |&gt;&quot;,&quot;  knitr::kable()&quot;]">
+<div class="sourceCode cell-code" id="cb1"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(anystyleR)</span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(dplyr)</span>
+<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a>file <span class="ot">&lt;-</span> <span class="fu">system.file</span>(<span class="st">&quot;extdata&quot;</span>, <span class="st">&quot;central_bank_climate.rds&quot;</span>, <span class="at">package =</span> <span class="st">&quot;anystyleR&quot;</span>)</span>
+<span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a>climate <span class="ot">&lt;-</span> <span class="fu">readRDS</span>(file)</span>
+<span id="cb1-6"><a href="#cb1-6" aria-hidden="true" tabindex="-1"></a>documents <span class="ot">&lt;-</span> climate<span class="sc">$</span>documents</span>
+<span id="cb1-7"><a href="#cb1-7" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-8"><a href="#cb1-8" aria-hidden="true" tabindex="-1"></a>documents <span class="sc">|&gt;</span></span>
+<span id="cb1-9"><a href="#cb1-9" aria-hidden="true" tabindex="-1"></a>  <span class="fu">count</span>(bank, kind, <span class="at">name =</span> <span class="st">&quot;documents&quot;</span>) <span class="sc">|&gt;</span></span>
+<span id="cb1-10"><a href="#cb1-10" aria-hidden="true" tabindex="-1"></a>  knitr<span class="sc">::</span><span class="fu">kable</span>()</span></code></pre></div>
+<div class="cell-output-display">
+<table class="caption-top">
+<thead>
+<tr class="header">
+<th style="text-align: left;">bank</th>
+<th style="text-align: left;">kind</th>
+<th style="text-align: right;">documents</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Bank of England</td>
+<td style="text-align: left;">paper</td>
+<td style="text-align: right;">10</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Bank of England</td>
+<td style="text-align: left;">speech</td>
+<td style="text-align: right;">4</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">European Central Bank</td>
+<td style="text-align: left;">paper</td>
+<td style="text-align: right;">10</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">European Central Bank</td>
+<td style="text-align: left;">speech</td>
+<td style="text-align: right;">25</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Federal Reserve</td>
+<td style="text-align: left;">paper</td>
+<td style="text-align: right;">7</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Federal Reserve</td>
+<td style="text-align: left;">speech</td>
+<td style="text-align: right;">8</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<p>They come from a larger database of central bank documents. Documents with fewer than five references are left out, as are a few kept for an evaluation, and only ten papers of the European Central Bank were drawn, at random: this is a sample to learn with, not a picture of the three institutions.</p>
+<h2 id="step-1-parsing">Step 1: parsing</h2>
+<p>The references were already separated, one string each. <code>parse_ref_to_df()</code> sends them to anystyle; <code>doc</code> says which document each one comes from, here in a table <code>references</code> with the columns <code>text</code> and <code>doc</code>. <code>score = TRUE</code> also asks anystyle how sure it is.</p>
+<div class="cell" data-original.code="[&quot;parsed &lt;- parse_ref_to_df(&quot;,&quot;  references$text,&quot;,&quot;  doc = references$doc,&quot;,&quot;  clean = FALSE,&quot;,&quot;  score = TRUE&quot;,&quot;)&quot;]">
+<div class="sourceCode cell-code" id="cb2"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a>parsed <span class="ot">&lt;-</span> <span class="fu">parse_ref_to_df</span>(</span>
+<span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a>  references<span class="sc">$</span>text,</span>
+<span id="cb2-3"><a href="#cb2-3" aria-hidden="true" tabindex="-1"></a>  <span class="at">doc =</span> references<span class="sc">$</span>doc,</span>
+<span id="cb2-4"><a href="#cb2-4" aria-hidden="true" tabindex="-1"></a>  <span class="at">clean =</span> <span class="cn">FALSE</span>,</span>
+<span id="cb2-5"><a href="#cb2-5" aria-hidden="true" tabindex="-1"></a>  <span class="at">score =</span> <span class="cn">TRUE</span></span>
+<span id="cb2-6"><a href="#cb2-6" aria-hidden="true" tabindex="-1"></a>)</span></code></pre></div>
+</div>
+<p>This step needs anystyle (see <code>install_anystyle()</code>), so its result is recorded in the package. The rest of the vignette runs without anystyle.</p>
+<div class="cell" data-original.code="[&quot;parsed &lt;- climate$parsed&quot;,&quot;nrow(parsed)&quot;]">
+<div class="sourceCode cell-code" id="cb3"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a>parsed <span class="ot">&lt;-</span> climate<span class="sc">$</span>parsed</span>
+<span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a><span class="fu">nrow</span>(parsed)</span>
+<span id="cb3-3"><a href="#cb3-3" aria-hidden="true" tabindex="-1"></a><span class="co">#&gt; [1] 2185</span></span></code></pre></div>
+</div>
+<p>If you start from PDFs, <code>find_ref_to_df()</code> finds the references as well. With <code>clean = TRUE</code>, the default of both functions, step 2 is included.</p>
+<h2 id="step-2-cleaning">Step 2: cleaning</h2>
+<p>anystyle was trained mostly on references of academic journals. Here is what it makes of four references of our documents, next to the result of <code>clean_ref()</code>:</p>
+<div class="cell" data-original.code="[&quot;references &lt;- clean_ref(parsed)&quot;,&quot;&quot;,&quot;examples &lt;- c(&quot;,&quot;  &quot;^European Systemic Risk Board, .Positively green&quot;,&quot;,&quot;  &quot;^Batten, S, Sowerbutts, R and Tanaka, M \\(2016\\) .*no\\. 603, London&quot;,&quot;,&quot;  &quot;^Carney, M\\. \\(2015\\), .*speech at Lloyd.s of London, September\\.$&quot;,&quot;,&quot;  &quot;^Cassola N\\., C\\. Morana&quot;&quot;,&quot;)&quot;,&quot;rows &lt;- unname(sapply(examples, \(x) grep(x, references$full_ref)[1]))&quot;,&quot;writeLines(strwrap(references$full_ref[rows], width = 80, exdent = 4))&quot;]">
+<div class="sourceCode cell-code" id="cb4"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a>references <span class="ot">&lt;-</span> <span class="fu">clean_ref</span>(parsed)</span>
+<span id="cb4-2"><a href="#cb4-2" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb4-3"><a href="#cb4-3" aria-hidden="true" tabindex="-1"></a>examples <span class="ot">&lt;-</span> <span class="fu">c</span>(</span>
+<span id="cb4-4"><a href="#cb4-4" aria-hidden="true" tabindex="-1"></a>  <span class="st">&quot;^European Systemic Risk Board, .Positively green&quot;</span>,</span>
+<span id="cb4-5"><a href="#cb4-5" aria-hidden="true" tabindex="-1"></a>  <span class="st">&quot;^Batten, S, Sowerbutts, R and Tanaka, M </span><span class="sc">\\</span><span class="st">(2016</span><span class="sc">\\</span><span class="st">) .*no</span><span class="sc">\\</span><span class="st">. 603, London&quot;</span>,</span>
+<span id="cb4-6"><a href="#cb4-6" aria-hidden="true" tabindex="-1"></a>  <span class="st">&quot;^Carney, M</span><span class="sc">\\</span><span class="st">. </span><span class="sc">\\</span><span class="st">(2015</span><span class="sc">\\</span><span class="st">), .*speech at Lloyd.s of London, September</span><span class="sc">\\</span><span class="st">.$&quot;</span>,</span>
+<span id="cb4-7"><a href="#cb4-7" aria-hidden="true" tabindex="-1"></a>  <span class="st">&quot;^Cassola N</span><span class="sc">\\</span><span class="st">., C</span><span class="sc">\\</span><span class="st">. Morana&quot;</span></span>
+<span id="cb4-8"><a href="#cb4-8" aria-hidden="true" tabindex="-1"></a>)</span>
+<span id="cb4-9"><a href="#cb4-9" aria-hidden="true" tabindex="-1"></a>rows <span class="ot">&lt;-</span> <span class="fu">unname</span>(<span class="fu">sapply</span>(examples, \(x) <span class="fu">grep</span>(x, references<span class="sc">$</span>full_ref)[<span class="dv">1</span>]))</span>
+<span id="cb4-10"><a href="#cb4-10" aria-hidden="true" tabindex="-1"></a><span class="fu">writeLines</span>(<span class="fu">strwrap</span>(references<span class="sc">$</span>full_ref[rows], <span class="at">width =</span> <span class="dv">80</span>, <span class="at">exdent =</span> <span class="dv">4</span>))</span>
+<span id="cb4-11"><a href="#cb4-11" aria-hidden="true" tabindex="-1"></a><span class="co">#&gt; European Systemic Risk Board, “Positively green: Measuring climate change risks</span></span>
+<span id="cb4-12"><a href="#cb4-12" aria-hidden="true" tabindex="-1"></a><span class="co">#&gt;     to financial stability,” Report, 2020.</span></span>
+<span id="cb4-13"><a href="#cb4-13" aria-hidden="true" tabindex="-1"></a><span class="co">#&gt; Batten, S, Sowerbutts, R and Tanaka, M (2016) ‘Let’s talk about the weather:</span></span>
+<span id="cb4-14"><a href="#cb4-14" aria-hidden="true" tabindex="-1"></a><span class="co">#&gt;     The impact of climate change on central banks,’ Bank of England Staff</span></span>
+<span id="cb4-15"><a href="#cb4-15" aria-hidden="true" tabindex="-1"></a><span class="co">#&gt;     Working Paper no. 603, London.</span></span>
+<span id="cb4-16"><a href="#cb4-16" aria-hidden="true" tabindex="-1"></a><span class="co">#&gt; Carney, M. (2015), “Breaking the Tragedy of the Horizon – climate change and</span></span>
+<span id="cb4-17"><a href="#cb4-17" aria-hidden="true" tabindex="-1"></a><span class="co">#&gt;     financial stability”, speech at Lloyd’s of London, September.</span></span>
+<span id="cb4-18"><a href="#cb4-18" aria-hidden="true" tabindex="-1"></a><span class="co">#&gt; Cassola N., C. Morana, and E. Ossola (2023) &quot;Green risk in Europe&quot;, Working</span></span>
+<span id="cb4-19"><a href="#cb4-19" aria-hidden="true" tabindex="-1"></a><span class="co">#&gt;     Papers 526, University of Milano-Bicocca, Department of Economics.</span></span></code></pre></div>
+</div>
+<div class="cell" data-original.code="[&quot;# First author as anystyle splits it: &quot;family, given&quot;&quot;,&quot;raw_author &lt;- sapply(&quot;,&quot;  parsed$author[rows],&quot;,&quot;  \(a) paste0(a$family[1], &quot;, &quot;, a$given[1])&quot;,&quot;)&quot;,&quot;&quot;,&quot;tibble(&quot;,&quot;  `anystyle: author` = raw_author,&quot;,&quot;  `anystyle: type` = parsed$type[rows],&quot;,&quot;  `cleaned: author` = references$first_author[rows],&quot;,&quot;  `cleaned: type` = references$type[rows],&quot;,&quot;  `cleaned: number` = references$number[rows]&quot;,&quot;) |&gt;&quot;,&quot;  knitr::kable()&quot;]">
+<div class="sourceCode cell-code" id="cb5"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a><span class="co"># First author as anystyle splits it: &quot;family, given&quot;</span></span>
+<span id="cb5-2"><a href="#cb5-2" aria-hidden="true" tabindex="-1"></a>raw_author <span class="ot">&lt;-</span> <span class="fu">sapply</span>(</span>
+<span id="cb5-3"><a href="#cb5-3" aria-hidden="true" tabindex="-1"></a>  parsed<span class="sc">$</span>author[rows],</span>
+<span id="cb5-4"><a href="#cb5-4" aria-hidden="true" tabindex="-1"></a>  \(a) <span class="fu">paste0</span>(a<span class="sc">$</span>family[<span class="dv">1</span>], <span class="st">&quot;, &quot;</span>, a<span class="sc">$</span>given[<span class="dv">1</span>])</span>
+<span id="cb5-5"><a href="#cb5-5" aria-hidden="true" tabindex="-1"></a>)</span>
+<span id="cb5-6"><a href="#cb5-6" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb5-7"><a href="#cb5-7" aria-hidden="true" tabindex="-1"></a><span class="fu">tibble</span>(</span>
+<span id="cb5-8"><a href="#cb5-8" aria-hidden="true" tabindex="-1"></a>  <span class="st">`</span><span class="at">anystyle: author</span><span class="st">`</span> <span class="ot">=</span> raw_author,</span>
+<span id="cb5-9"><a href="#cb5-9" aria-hidden="true" tabindex="-1"></a>  <span class="st">`</span><span class="at">anystyle: type</span><span class="st">`</span> <span class="ot">=</span> parsed<span class="sc">$</span>type[rows],</span>
+<span id="cb5-10"><a href="#cb5-10" aria-hidden="true" tabindex="-1"></a>  <span class="st">`</span><span class="at">cleaned: author</span><span class="st">`</span> <span class="ot">=</span> references<span class="sc">$</span>first_author[rows],</span>
+<span id="cb5-11"><a href="#cb5-11" aria-hidden="true" tabindex="-1"></a>  <span class="st">`</span><span class="at">cleaned: type</span><span class="st">`</span> <span class="ot">=</span> references<span class="sc">$</span>type[rows],</span>
+<span id="cb5-12"><a href="#cb5-12" aria-hidden="true" tabindex="-1"></a>  <span class="st">`</span><span class="at">cleaned: number</span><span class="st">`</span> <span class="ot">=</span> references<span class="sc">$</span>number[rows]</span>
+<span id="cb5-13"><a href="#cb5-13" aria-hidden="true" tabindex="-1"></a>) <span class="sc">|&gt;</span></span>
+<span id="cb5-14"><a href="#cb5-14" aria-hidden="true" tabindex="-1"></a>  knitr<span class="sc">::</span><span class="fu">kable</span>()</span></code></pre></div>
+<div class="cell-output-display">
+<table class="caption-top">
+<colgroup>
+<col style="width: 28%">
+<col style="width: 15%">
+<col style="width: 27%">
+<col style="width: 13%">
+<col style="width: 15%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">anystyle: author</th>
+<th style="text-align: left;">anystyle: type</th>
+<th style="text-align: left;">cleaned: author</th>
+<th style="text-align: left;">cleaned: type</th>
+<th style="text-align: left;">cleaned: number</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Board, European Systemic Risk</td>
+<td style="text-align: left;">report</td>
+<td style="text-align: left;">European Systemic Risk Board</td>
+<td style="text-align: left;">report</td>
+<td style="text-align: left;">NA</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Batten, S.</td>
+<td style="text-align: left;">article-journal</td>
+<td style="text-align: left;">Batten</td>
+<td style="text-align: left;">report</td>
+<td style="text-align: left;">603</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Carney, M.</td>
+<td style="text-align: left;">article-journal</td>
+<td style="text-align: left;">Carney</td>
+<td style="text-align: left;">speech</td>
+<td style="text-align: left;">NA</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">N., Cassola</td>
+<td style="text-align: left;">NA</td>
+<td style="text-align: left;">Cassola</td>
+<td style="text-align: left;">report</td>
+<td style="text-align: left;">526</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<p>The Board is no longer a person whose given name is “European Systemic Risk”, the working paper is a report with its number, Carney’s text is a speech, and “Cassola N.” has its surname back. The column <code>flag</code> records the rules applied to each reference:</p>
+<div class="cell" data-original.code="[&quot;flags &lt;- strsplit(references$flag, &quot;; &quot;)&quot;,&quot;tibble(flag = unlist(flags)) |&gt;&quot;,&quot;  filter(!is.na(flag)) |&gt;&quot;,&quot;  count(flag, sort = TRUE) |&gt;&quot;,&quot;  slice_head(n = 6) |&gt;&quot;,&quot;  knitr::kable()&quot;]">
+<div class="sourceCode cell-code" id="cb6"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a>flags <span class="ot">&lt;-</span> <span class="fu">strsplit</span>(references<span class="sc">$</span>flag, <span class="st">&quot;; &quot;</span>)</span>
+<span id="cb6-2"><a href="#cb6-2" aria-hidden="true" tabindex="-1"></a><span class="fu">tibble</span>(<span class="at">flag =</span> <span class="fu">unlist</span>(flags)) <span class="sc">|&gt;</span></span>
+<span id="cb6-3"><a href="#cb6-3" aria-hidden="true" tabindex="-1"></a>  <span class="fu">filter</span>(<span class="sc">!</span><span class="fu">is.na</span>(flag)) <span class="sc">|&gt;</span></span>
+<span id="cb6-4"><a href="#cb6-4" aria-hidden="true" tabindex="-1"></a>  <span class="fu">count</span>(flag, <span class="at">sort =</span> <span class="cn">TRUE</span>) <span class="sc">|&gt;</span></span>
+<span id="cb6-5"><a href="#cb6-5" aria-hidden="true" tabindex="-1"></a>  <span class="fu">slice_head</span>(<span class="at">n =</span> <span class="dv">6</span>) <span class="sc">|&gt;</span></span>
+<span id="cb6-6"><a href="#cb6-6" aria-hidden="true" tabindex="-1"></a>  knitr<span class="sc">::</span><span class="fu">kable</span>()</span></code></pre></div>
+<div class="cell-output-display">
+<table class="caption-top">
+<thead>
+<tr class="header">
+<th style="text-align: left;">flag</th>
+<th style="text-align: right;">n</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">report_series</td>
+<td style="text-align: right;">367</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">institutional_author</td>
+<td style="text-align: right;">266</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">given_restored</td>
+<td style="text-align: right;">116</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">speech</td>
+<td style="text-align: right;">85</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">series_to_container</td>
+<td style="text-align: right;">70</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">family_given_swapped</td>
+<td style="text-align: right;">60</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<p><code>?clean_ref</code> explains each of them. The first ones are typical of grey literature. <code>ditto_filled</code> matters in economics: when a dash replaces the names of the previous reference, the authors are filled in.</p>
+<div class="cell" data-original.code="[&quot;references |&gt;&quot;,&quot;  filter(grepl(&quot;ditto_filled&quot;, flag), grepl(&quot;cost of carbon&quot;, full_ref)) |&gt;&quot;,&quot;  select(full_ref, authors) |&gt;&quot;,&quot;  knitr::kable()&quot;]">
+<div class="sourceCode cell-code" id="cb7"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb7-1"><a href="#cb7-1" aria-hidden="true" tabindex="-1"></a>references <span class="sc">|&gt;</span></span>
+<span id="cb7-2"><a href="#cb7-2" aria-hidden="true" tabindex="-1"></a>  <span class="fu">filter</span>(<span class="fu">grepl</span>(<span class="st">&quot;ditto_filled&quot;</span>, flag), <span class="fu">grepl</span>(<span class="st">&quot;cost of carbon&quot;</span>, full_ref)) <span class="sc">|&gt;</span></span>
+<span id="cb7-3"><a href="#cb7-3" aria-hidden="true" tabindex="-1"></a>  <span class="fu">select</span>(full_ref, authors) <span class="sc">|&gt;</span></span>
+<span id="cb7-4"><a href="#cb7-4" aria-hidden="true" tabindex="-1"></a>  knitr<span class="sc">::</span><span class="fu">kable</span>()</span></code></pre></div>
+<div class="cell-output-display">
+<table class="caption-top">
+<colgroup>
+<col style="width: 88%">
+<col style="width: 11%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">full_ref</th>
+<th style="text-align: left;">authors</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">——— (2017): “Revisiting the social cost of carbon,” Proceedings of the National Academy of Sciences, 114, 1518–1523.</td>
+<td style="text-align: left;">Nordhaus, W.D.</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<h2 id="step-3-checking">Step 3: checking</h2>
+<p><code>check_ref()</code> says how far each reference can be trusted, and why.</p>
+<div class="cell" data-original.code="[&quot;references &lt;- check_ref(references) |&gt;&quot;,&quot;  left_join(select(documents, doc, bank, kind), by = &quot;doc&quot;)&quot;,&quot;&quot;,&quot;references |&gt;&quot;,&quot;  count(kind, quality) |&gt;&quot;,&quot;  mutate(share = paste0(round(100 * n / sum(n)), &quot;%&quot;), .by = kind) |&gt;&quot;,&quot;  knitr::kable()&quot;]">
+<div class="sourceCode cell-code" id="cb8"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb8-1"><a href="#cb8-1" aria-hidden="true" tabindex="-1"></a>references <span class="ot">&lt;-</span> <span class="fu">check_ref</span>(references) <span class="sc">|&gt;</span></span>
+<span id="cb8-2"><a href="#cb8-2" aria-hidden="true" tabindex="-1"></a>  <span class="fu">left_join</span>(<span class="fu">select</span>(documents, doc, bank, kind), <span class="at">by =</span> <span class="st">&quot;doc&quot;</span>)</span>
+<span id="cb8-3"><a href="#cb8-3" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb8-4"><a href="#cb8-4" aria-hidden="true" tabindex="-1"></a>references <span class="sc">|&gt;</span></span>
+<span id="cb8-5"><a href="#cb8-5" aria-hidden="true" tabindex="-1"></a>  <span class="fu">count</span>(kind, quality) <span class="sc">|&gt;</span></span>
+<span id="cb8-6"><a href="#cb8-6" aria-hidden="true" tabindex="-1"></a>  <span class="fu">mutate</span>(<span class="at">share =</span> <span class="fu">paste0</span>(<span class="fu">round</span>(<span class="dv">100</span> <span class="sc">*</span> n <span class="sc">/</span> <span class="fu">sum</span>(n)), <span class="st">&quot;%&quot;</span>), <span class="at">.by =</span> kind) <span class="sc">|&gt;</span></span>
+<span id="cb8-7"><a href="#cb8-7" aria-hidden="true" tabindex="-1"></a>  knitr<span class="sc">::</span><span class="fu">kable</span>()</span></code></pre></div>
+<div class="cell-output-display">
+<table class="caption-top">
+<thead>
+<tr class="header">
+<th style="text-align: left;">kind</th>
+<th style="text-align: left;">quality</th>
+<th style="text-align: right;">n</th>
+<th style="text-align: left;">share</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">paper</td>
+<td style="text-align: left;">reliable</td>
+<td style="text-align: right;">1177</td>
+<td style="text-align: left;">71%</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">paper</td>
+<td style="text-align: left;">doubtful</td>
+<td style="text-align: right;">459</td>
+<td style="text-align: left;">28%</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">paper</td>
+<td style="text-align: left;">unusable</td>
+<td style="text-align: right;">28</td>
+<td style="text-align: left;">2%</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">speech</td>
+<td style="text-align: left;">reliable</td>
+<td style="text-align: right;">247</td>
+<td style="text-align: left;">47%</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">speech</td>
+<td style="text-align: left;">doubtful</td>
+<td style="text-align: right;">248</td>
+<td style="text-align: left;">48%</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">speech</td>
+<td style="text-align: left;">unusable</td>
+<td style="text-align: right;">26</td>
+<td style="text-align: left;">5%</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<p>A <code>doubtful</code> reference may well be right: something is missing, or the score is low. An <code>unusable</code> one is not one whole reference. Always read some:</p>
+<div class="cell" data-original.code="[&quot;references |&gt;&quot;,&quot;  filter(quality == &quot;unusable&quot;, nchar(full_ref) &lt; 200) |&gt;&quot;,&quot;  slice_head(n = 4) |&gt;&quot;,&quot;  select(full_ref, issues) |&gt;&quot;,&quot;  knitr::kable()&quot;]">
+<div class="sourceCode cell-code" id="cb9"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb9-1"><a href="#cb9-1" aria-hidden="true" tabindex="-1"></a>references <span class="sc">|&gt;</span></span>
+<span id="cb9-2"><a href="#cb9-2" aria-hidden="true" tabindex="-1"></a>  <span class="fu">filter</span>(quality <span class="sc">==</span> <span class="st">&quot;unusable&quot;</span>, <span class="fu">nchar</span>(full_ref) <span class="sc">&lt;</span> <span class="dv">200</span>) <span class="sc">|&gt;</span></span>
+<span id="cb9-3"><a href="#cb9-3" aria-hidden="true" tabindex="-1"></a>  <span class="fu">slice_head</span>(<span class="at">n =</span> <span class="dv">4</span>) <span class="sc">|&gt;</span></span>
+<span id="cb9-4"><a href="#cb9-4" aria-hidden="true" tabindex="-1"></a>  <span class="fu">select</span>(full_ref, issues) <span class="sc">|&gt;</span></span>
+<span id="cb9-5"><a href="#cb9-5" aria-hidden="true" tabindex="-1"></a>  knitr<span class="sc">::</span><span class="fu">kable</span>()</span></code></pre></div>
+<div class="cell-output-display">
+<table class="caption-top">
+<colgroup>
+<col style="width: 78%">
+<col style="width: 21%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">full_ref</th>
+<th style="text-align: left;">issues</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Rodnyansky, A. &amp; Darmouni, O. M. (2017), ‘The Effects of Quantitative Easing on Bank Lending Behavior’,</td>
+<td style="text-align: left;">truncated_end; no_source</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Note: The and 2013. ECB Working plots</td>
+<td style="text-align: left;">note_or_notice; low_score; no_author; no_source</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">European Centre for Medium-Range Weather Forecasts (ECMWF). Copernicus: 2019 was the second warmest year and the last five years were the warmest on record (press release), 2020.</td>
+<td style="text-align: left;">running_text; low_score; no_author; no_source</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Chatterji, A. K., Durand, R., Levine, D. I., &amp; Touboul, S. (2016). Do ratings of firms converge? Implications for managers, investors and strategy researchers. Strategic Manage-</td>
+<td style="text-align: left;">truncated_end; no_source</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<p>The third line is in fact a whole reference: the rules are not infallible either, and reading a few cases tells you how much to trust them.</p>
+<p>Speeches have more doubtful references than papers. Dropping them all would therefore change the comparison between papers and speeches: the references with a low score are not a random part of the whole. We drop only the unusable ones.</p>
+<div class="cell" data-original.code="[&quot;usable &lt;- filter(references, quality != &quot;unusable&quot;)&quot;,&quot;nrow(usable)&quot;]">
+<div class="sourceCode cell-code" id="cb10"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb10-1"><a href="#cb10-1" aria-hidden="true" tabindex="-1"></a>usable <span class="ot">&lt;-</span> <span class="fu">filter</span>(references, quality <span class="sc">!=</span> <span class="st">&quot;unusable&quot;</span>)</span>
+<span id="cb10-2"><a href="#cb10-2" aria-hidden="true" tabindex="-1"></a><span class="fu">nrow</span>(usable)</span>
+<span id="cb10-3"><a href="#cb10-3" aria-hidden="true" tabindex="-1"></a><span class="co">#&gt; [1] 2131</span></span></code></pre></div>
+</div>
+<p>These categories are no measure of quality on their own. For a publication, draw a sample, enter the right values by hand, and give both to <code>evaluate_ref()</code>, which returns the agreement for each field.</p>
+<h2 id="step-4-what-is-cited">Step 4: what is cited?</h2>
+<p>The type of a reference is the field to use with most care. Even after the cleaning, some reports of institutions remain typed as journal articles, and a part has no type. So we put first all the references signed by an institution, whatever their type.</p>
+<div class="cell" data-original.code="[&quot;# `literal` holds the names of institutions&quot;,&quot;signed_by_institution &lt;- sapply(&quot;,&quot;  usable$author,&quot;,&quot;  \(a) nrow(a) &gt; 0 &amp;&amp; !is.na(a$literal[1])&quot;,&quot;)&quot;,&quot;&quot;,&quot;usable &lt;- usable |&gt;&quot;,&quot;  mutate(&quot;,&quot;    category = case_when(&quot;,&quot;      signed_by_institution ~ &quot;Institution as author&quot;,&quot;,&quot;      type == &quot;article-journal&quot; ~ &quot;Journal article&quot;,&quot;,&quot;      type == &quot;report&quot; ~ &quot;Working paper or report&quot;,&quot;,&quot;      type == &quot;speech&quot; ~ &quot;Speech&quot;,&quot;,&quot;      type %in% c(&quot;book&quot;, &quot;chapter&quot;) ~ &quot;Book or chapter&quot;,&quot;,&quot;      .default = &quot;Other or unknown&quot;&quot;,&quot;    )&quot;,&quot;  )&quot;,&quot;shares &lt;- usable |&gt;&quot;,&quot;  count(kind, category) |&gt;&quot;,&quot;  mutate(share = n / sum(n), .by = kind)&quot;]">
+<div class="sourceCode cell-code" id="cb11"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb11-1"><a href="#cb11-1" aria-hidden="true" tabindex="-1"></a><span class="co"># `literal` holds the names of institutions</span></span>
+<span id="cb11-2"><a href="#cb11-2" aria-hidden="true" tabindex="-1"></a>signed_by_institution <span class="ot">&lt;-</span> <span class="fu">sapply</span>(</span>
+<span id="cb11-3"><a href="#cb11-3" aria-hidden="true" tabindex="-1"></a>  usable<span class="sc">$</span>author,</span>
+<span id="cb11-4"><a href="#cb11-4" aria-hidden="true" tabindex="-1"></a>  \(a) <span class="fu">nrow</span>(a) <span class="sc">&gt;</span> <span class="dv">0</span> <span class="sc">&amp;&amp;</span> <span class="sc">!</span><span class="fu">is.na</span>(a<span class="sc">$</span>literal[<span class="dv">1</span>])</span>
+<span id="cb11-5"><a href="#cb11-5" aria-hidden="true" tabindex="-1"></a>)</span>
+<span id="cb11-6"><a href="#cb11-6" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb11-7"><a href="#cb11-7" aria-hidden="true" tabindex="-1"></a>usable <span class="ot">&lt;-</span> usable <span class="sc">|&gt;</span></span>
+<span id="cb11-8"><a href="#cb11-8" aria-hidden="true" tabindex="-1"></a>  <span class="fu">mutate</span>(</span>
+<span id="cb11-9"><a href="#cb11-9" aria-hidden="true" tabindex="-1"></a>    <span class="at">category =</span> <span class="fu">case_when</span>(</span>
+<span id="cb11-10"><a href="#cb11-10" aria-hidden="true" tabindex="-1"></a>      signed_by_institution <span class="sc">~</span> <span class="st">&quot;Institution as author&quot;</span>,</span>
+<span id="cb11-11"><a href="#cb11-11" aria-hidden="true" tabindex="-1"></a>      type <span class="sc">==</span> <span class="st">&quot;article-journal&quot;</span> <span class="sc">~</span> <span class="st">&quot;Journal article&quot;</span>,</span>
+<span id="cb11-12"><a href="#cb11-12" aria-hidden="true" tabindex="-1"></a>      type <span class="sc">==</span> <span class="st">&quot;report&quot;</span> <span class="sc">~</span> <span class="st">&quot;Working paper or report&quot;</span>,</span>
+<span id="cb11-13"><a href="#cb11-13" aria-hidden="true" tabindex="-1"></a>      type <span class="sc">==</span> <span class="st">&quot;speech&quot;</span> <span class="sc">~</span> <span class="st">&quot;Speech&quot;</span>,</span>
+<span id="cb11-14"><a href="#cb11-14" aria-hidden="true" tabindex="-1"></a>      type <span class="sc">%in%</span> <span class="fu">c</span>(<span class="st">&quot;book&quot;</span>, <span class="st">&quot;chapter&quot;</span>) <span class="sc">~</span> <span class="st">&quot;Book or chapter&quot;</span>,</span>
+<span id="cb11-15"><a href="#cb11-15" aria-hidden="true" tabindex="-1"></a>      <span class="at">.default =</span> <span class="st">&quot;Other or unknown&quot;</span></span>
+<span id="cb11-16"><a href="#cb11-16" aria-hidden="true" tabindex="-1"></a>    )</span>
+<span id="cb11-17"><a href="#cb11-17" aria-hidden="true" tabindex="-1"></a>  )</span>
+<span id="cb11-18"><a href="#cb11-18" aria-hidden="true" tabindex="-1"></a>shares <span class="ot">&lt;-</span> usable <span class="sc">|&gt;</span></span>
+<span id="cb11-19"><a href="#cb11-19" aria-hidden="true" tabindex="-1"></a>  <span class="fu">count</span>(kind, category) <span class="sc">|&gt;</span></span>
+<span id="cb11-20"><a href="#cb11-20" aria-hidden="true" tabindex="-1"></a>  <span class="fu">mutate</span>(<span class="at">share =</span> n <span class="sc">/</span> <span class="fu">sum</span>(n), <span class="at">.by =</span> kind)</span></code></pre></div>
+</div>
+<div class="cell" data-original.code="[&quot;library(ggplot2)&quot;,&quot;shares |&gt;&quot;,&quot;  mutate(&quot;,&quot;    category = reorder(category, share, FUN = max),&quot;,&quot;    kind = factor(kind, c(&quot;speech&quot;, &quot;paper&quot;), c(&quot;Speeches&quot;, &quot;Papers&quot;))&quot;,&quot;  ) |&gt;&quot;,&quot;  ggplot(aes(share, category, fill = kind)) +&quot;,&quot;  geom_col(position = position_dodge(width = 0.75), width = 0.7) +&quot;,&quot;  scale_x_continuous(labels = \(x) paste0(round(100 * x), &quot;%&quot;), expand = expansion(mult = c(0, 0.05))) +&quot;,&quot;  # Okabe-Ito colours, readable by colour-blind readers&quot;,&quot;  scale_fill_manual(values = c(Papers = &quot;#0072B2&quot;, Speeches = &quot;#E69F00&quot;), breaks = c(&quot;Papers&quot;, &quot;Speeches&quot;)) +&quot;,&quot;  labs(x = &quot;Share of the references&quot;, y = NULL, fill = NULL) +&quot;,&quot;  theme_minimal(base_size = 16) +&quot;,&quot;  theme(legend.position = &quot;top&quot;, panel.grid.major.y = element_blank())&quot;]">
+<div class="cell-output-display">
+<div id="fig-categories" class="quarto-float quarto-figure quarto-figure-center" alt="Bar chart of the share of references by category. Journal articles are 53% of the references of papers and 31% of those of speeches. Institutions as authors are 9% and 21%, speeches 1% and 14%, working papers and reports 18% and 13%, books and chapters 10% and 11%, others 8% and 11%.">
+<figure class="quarto-float quarto-float-fig">
+<div aria-describedby="fig-categories-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img role="img" aria-label="Bar chart of the share of references by category. Journal articles are 53% of the references of papers and 31% of those of speeches. Institutions as authors are 9% and 21%, speeches 1% and 14%, working papers and reports 18% and 13%, books and chapters 10% and 11%, others 8% and 11%." src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAABsAAAAPACAIAAAAE4yuOAAAACXBIWXMAAB2HAAAdhwGP5fFlAAAgAElEQVR4nOzdZ2BW9f034BNmwkb2EAQBoYCIIoJWBVFUUAQnOCoojrpnbeVfte4qUicqVpGixeLAQRWBMpSCUgQXFGRGRggjQZIwMrifF+f/3E8ekhMCBILxul79cub33OdWwoffSIjFYgEAAAAAQGHKlXYBAAAAAMChS4AIAAAAAEQSIAIAAAAAkQSIAAAAAEAkASIAAAAAEEmACAAAAABEEiACAAAAAJEEiAAAAABAJAEiAAAAABBJgAgAAAAARBIgAgAAAACRBIgAAAAAQCQBIgAAAAAQSYAIAAAAAEQSIAIAAAAAkQSIAAAAAEAkASIAAAAAEEmACAAAAABEEiACAAAAAJEEiAAAAABAJAEiAAAAABBJgAgAAAAARBIgAgAAAACRBIgAAAAAQCQBIgAAAAAQSYAIAAAAAEQSIAIAAAAAkQSIAAAAAEAkASIAAAAAEEmACAAAAABEEiACAAAAAJEEiAAAAABAJAEiAAAAABBJgAgAAAAARBIgAgAAAACRBIgAAAAAQCQBIgAAAAAQSYAIAAAAAEQSIAIAAAAAkQSIAAAAAEAkASIAAAAAEEmACAAAAABEEiACAAAAAJEEiAAAAABApAqlXQAAAAdQwp0fldatY0+dW1q35gBJeT2htG7daHCstG4NAOiBCAAAAABEEiACAAAAAJEEiAAAAABAJAEiAAAAABBJgAgAAAAARBIgAgAAAACRBIgAAAAAQCQBIgAAPw+NGjVKiJaYmNihQ4fzzz///vvv37RpU2kXy8/GF198cf311x977LH169evVKlS3bp1O3bs2KdPnxdffHHDhg2lXV3pSE5ODv+zOvvss0u7FgAOCQJEAADKgp07dy5cuHDChAkPPvhg69atn3nmmV27dpV2URzS5s+ff84553Tv3v3ll19esGDBxo0bc3JyNm/e/P3333/yySc33HBD48aN77777pycnNKuFABKWYXSLgAAAPbOkUceWb169fxbYrHYxo0b161bF/64ZcuW2267LScn56677iqlGjnUvfPOO4MGDcrNzQ1/rFGjRosWLZo2bZqWlpacnJySkhKLxfLy8oYPHz5jxoxp06bt9pUDgF8UPRABAPiZCfuL5ff111+vXbs2KyvrxRdfbNCgQXjYH//4xyVLlpR2sRyKli9ffsUVV4TpYbt27caNG5eWlvb1119PnDhx9uzZa9euXbly5U033ZSYmBgEwbx5826++ebSLhkASpMAEQCAMqJKlSrXX3/9v/71r6SkpCAIduzY8eijj5Z2URyKHn744R07dgRB0KZNm88++2zgwIHly5fPf0Dz5s2fe+65sWPHhj+OGTNm+vTppVQsAJQ+ASIAAGVK+/btr7322rA9Y8aM0i6HQ9H7778fNh588MG6detGHXbhhRf+5je/CdujR48+WNUBwCFHgAgAQFnTpUuXsLF27dpYLFbi18/MzNy5c2eJX3aPli9ffvBvWvakp6dv2bIlbHfr1q3og0877bSw8f333xd9ZG5ubkZGhqV7ACiTBIgAAJRZeXl5eXl5u23817/+de2117Zv3/6www5LTExs0aLFySeffPPNNy9evLjgFRYuXJiQkJCQkPDnP/85CIK33367S5cuNWrUSExMrFKlSqtWra666qrPP/+86DIyMzOfffbZXr16NWnSJDExsWXLlmecccbIkSOzsrIKPX7QoEEJCQnhQOxwDr6zzz67Vq1axxxzzG5Hpqam3nvvvWeccUbLli2TkpJat2595plnPvbYYxkZGXvzOf2ylCv3//4SlJKSUvTBvXv3Hj58+PDhw2+55Zb82y+66KL4O9q0adNVV11Vr169GjVqVKhQoUGDBr/+9a+HDx++devWoi8+Z86cG264oV27djVr1qxdu3aXLl2GDh06f/78PT7Cvp24ffv2F1988fTTT2/SpEnlypWbNm3aq1evF154Iep7GJeXlzdq1KgePXo0bNgwKSmpbdu255133pQpUw5EkRMnTrzkkku6dOlSu3btunXrdu3a9bLLLps9e3bRZwFwoCUciH+SBQDgEJFw50eldevYU+eW7AUbNWq0fv36IAimTp3aq1evIo68/fbbn3766SAI6tSps2nTpvj2jRs3Dhw4cNq0aYWelZCQcP31148cOTL/xoULF3bo0CEIgscffzwtLe2JJ54o9NwrrrjilVdeqVy5csFdEydOvPbaawsNqmrXrv3qq68OGDBgt+2DBg166623EhMTt2/f/uGHH1500UXZ2dlBEFSrVi1/Mvjoo48+8sgj27ZtK3jlunXrjhkzpk+fPoVWu89SXk8o2QsWX6PBJfnXloYNG6ampgZBcOqpp37yySfxrLb4LrroonfeeScxMXHhwoW//vWvC32/jRo1euONN+J9GPPLysoaOnToW2+9VejFzz333DfeeKNGjRoleOK///3vyy+/fNWqVQV3HX744WPHjj311FPjW5KTk4844oggCM4666zXX399wIABc+bMKXjioEGD/v73v5dUkcuXL7/kkku++uqrQs8677zz3n777YoVKxa6F4ADTQ9EAADKlMWLF48aNSpsn3LKKfHteXl5Z599djw9PPLII88888wLL7zw5JNPrlatWhAEsVjsxRdfDHsaFjR+/Ph4enjYYYf16tWrTZs2CQn/G6iNHTv2oosuKvSs/v37h+lShQoVOnTo0L9//w4dOlSoUCEcS3vhhRe+9NJLUc/y3XffXXzxxdnZ2W3atOnXr991110X3/Xyyy8PGzYsTA/r16/fq1evCy64oHv37uGVN23adNlll61cuXKfPsKy77LLLgsbM2fObNeu3csvv7xx48Z9uE5eXl78/ZYrV65jx449evSoXr16uDclJaVv377//ve/dztr27Ztp512Wjxfq1evXq9evU4//fR69eqFWz766KOTTz45f/a9nyfOnj27d+/eYXqYkJDQpk2b/v37H3/88ZUqVQqCYPXq1X369Ck0Ity6devZZ589Z86cGjVq9O7d+84777z88ssPO+ywcO+4ceOeeeaZEinyp59+Ouecc8L0MCEh4dhjjx0wYMBZZ511+OGHhwd88MEHd999955eCAAHigARAIAyYufOna+++uppp50W75R30003xfeOGTMmjCdq1KgxefLkZcuWTZo06e233/7ss8/Wr19/5513hodFrZURDr2sV6/elClTNm3aNHXq1CVLlmzcuDGeG3700Uf//Oc/85+yYsWKq6++OhxDfeGFF65Zs+a7776bMGHCd999t3bt2gsuuCAIgl27dt16662Fjp7Oy8u7/PLLq1at+te//nXx4sUffPDB8OHDw107duy49dZbw6hlxIgRa9asmTp16jvvvDN79uyVK1d26tQpCIItW7Y89dRTJfTRljX3339/69atw3ZycvL111/fqFGjk0466Y9//OO0adPCBZqLIycn57vvvguC4De/+U16evq33347ffr0LVu2fPjhh7Vr1w7f1O23377bWXfdddfcuXPDr9O4ceM2bNgwderUKVOmbNiw4a233goXdfn222/j38n9PHHXrl033nhj+B/FCSec8OOPPy5ZsmTChAlz585dvHhx2EFy27ZtN9xwQ8HRabNnz16wYMFpp522bNmyTz/9dPjw4WPHjk1OTj777LPDAwr+97JvRY4YMSL8r+Doo49eunTpV1999d57733yySerVq16/vnnw2OeeeaZgtkoAAeHIcwAAGVZmRzC3KZNm93GP8ZisU2bNq1evTr/Eha33HJL/u5RV111VRh2vPzyy/FlmvM74ogjkpOTExIS0tPTa9asGW6MD2EOgqBmzZrffPNN8+bNdzvx1ltvffbZZ4Mg6NSp04IFC+LdEq+88sq//e1vQRBcfvnlY8eOLXjHSy+9dNy4cUEQ9OnTJ3/4GA5hDtsTJkzo37//bid+/vnnYefKM888c9KkSbvtnTlzZo8ePcIVQgrtVrbPyswQ5rDL2/XXXz9+/PiCy55Urly5e/fuPXv2PPPMM0844YRCTw+HMIft22677S9/+ctuB6xYseLYY4/96aefgiB49913zz///HD78uXL27Rps2vXrsqVK3/11Vft27ff7cTvv//+2GOPzcnJCYLgyy+/7Nq1636eOGbMmMGDB4fp4cyZM3cbaP/TTz8dffTRP/74YxAEs2bNOumkk/IPYQ6CoEOHDl9//XX58uXzn7Vly5b69evn5ORUqFAhMzMzfs19LrJXr15h7+A5c+YUXNmmZ8+e4YrqkyZNOvPMMwt9IwAcUHogAgDwM/PDDz/M+/999dVXycnJ8SQoKSnp4YcfDqdBjDv++OPvuuuuu+66q+Ccg6EjjzwyzCIzMzMLPeD2228vmB4GQfDggw+Ggzq/+eabeA6Ynp4ehoCHHXZYGC8W9PTTT1epUiWc1bHQqQy7d+9eMD0MgmDNmjVho9DZ7rp37z516tSpU6dGzdhIGAePGzcuOTn5z3/+86mnnpo/Vtu5c+eMGTPuv//+bt26tW/f/oUXXiii10XNmjXvv//+gttbtmx51113he1HH300vv2ll14Kv6h/+MMfCuZrYWAXX7Dlww8/3P8T4+U98MADBafprFmz5hVXXBG2C13h5JFHHtktPQyCoFatWkcddVS49nT+/172uciiv9Ivvvhi+JWOp/kAHGQCRAAAyojatWufdNJJN9xww8KFC4cNGxbvCRj67W9/++STTz755JPxudjyS0tL+/7774u+/m7r8MbVrFkz3qUx7CcVdhIMVz7p2bNnOJq1oPr164fDjbOzswvtKhgfKLqbdu3ahY1333332WefDftzxVWqVKlXr169evU6+eSTi34imjZt+rvf/W7GjBlbtmyZNm3aH//4x1//+tfhzIChRYsW3XTTTeecc86WLVsKvcLgwYNr1apV6K5bb701XPRjwYIFYVfEcBHwsBGOYS9U7969w8bMmTPjG/ftxKVLlyYnJwdB0KJFi7POOqvQs+68884wiC+YrVeqVOmcc84p9KxwMPJu9vnp4l/pq666quCI/rZt24Zf6SZNmkRdFoADqkJpFwAAAHtnj6swF0daWtqKFSt+/PHH5cuXf//99xMnTkxLSyvi+EaNGkXlgOHEbWEjnBEvCIL4YrJJSUkffPBB1Inx9X8LXfAkPox0N8ccc8yAAQMmTJgQTqH40EMPnXHGGaecckq3bt3iK7SwVxITE3v27NmzZ89wQsCpU6e+995748eP3759exAEH3/88XXXXfePf/yj4Im/+tWvoq5ZvXr1Fi1a/PDDD7t27Vq0aFH37t1zc3O/+eabMJhbunTp8uXLCz1xw4YNYSP+rdjnE8OzgiAIOwwWqnbt2scdd1yhu1q2bFmuXHE7nexzkUEQDBs27JNPPsnOzv7yyy/bt2/fpUuX008/vXv37ieccEKhiT8AB5nfLQAA+KXIy8t78803//GPf8ydO3dvV2No2bJlEXtbtWoVNuIpZPz6b7zxxhtvvLHH6xcaXzZr1izq+DFjxjRr1mzkyJE5OTmbNm0aN25cOJ1itWrVzjjjjH79+g0aNKjgeFWKo0qVKv369evXr98DDzxw9dVXh3PzjR8//uabb/71r3+928F7/GL88MMP8febnp4ejvDNzs6Oz4pYhPi3Yp9PjH8Po8LoosUXQS6OfS4ynGHg448/vvXWWxcuXLhr1665c+eGK7GEEW34fY7H9AAcfIYwAwDwi7Bq1aqjjz76yiuv/Pjjj8NUpXbt2l27dh04cOCDDz44e/bscDnafROOVA2X5Q0bYc+14gvHO+8mMTEx6vjq1as//fTTy5Yte+aZZ84666z4kZmZmRMmTBgyZEiHDh1mzZq1VzX8Qrzzzjuvvvrqq6++GjUqOe6II454//33W7RoEf4YH59efLt9Mfb5W7HPJ8a/kPuWJhec/bAI+/md79Wr1zfffPPxxx/fdNNN4YSkoUWLFj3++OOdO3e+8cYbdxutD8BBowciAABlX05OzhlnnLFs2bJwEec77rjjjDPO2K3vWNFDNVesWFHE3qVLl4aNOnXqhI34eOdXX331qquu2u8nKFyzZs1uueWWW265JTs7e8GCBXPmzPnXv/41ZcqUnTt3Llu27Lzzzvvuu+8aN258gO7+M/X888+Hs+81b9789NNPL/rg6tWr9+nT54UXXgiCoODcfHv7xYh/Kw4//PBw4eNi2ucTw+V9wgC9+Gftm30uMq58+fJnn312OPXnunXr5syZM2vWrIkTJy5btmzXrl0jR46sXr36448/XtKFA7BneiACAFD2vffee2F62KFDh6+++uq6664rOPK0iJV2gyBISUkposNafAGWNm3ahI349cMlLA60SpUqnXDCCbfddttHH330ww8/dOzYMRwi+ve///0g3P3nJd677euvvy7O8Vu3bg0bhU6CuWjRoqgTd+zYEZ8HsHXr1mEcGa49sm7dur3qTLfPJ8anPgy//4Vat27d7bfffvvtt48aNar4Vy7BIgvVuHHjCy644C9/+csPP/wQX1G96BWxAThwBIgAAJR98bVNLr300mrVqhV6zB67aD333HOFbs/MzHzppZfC9qmnnho2TjnllLDx9ttvhxPDFZSTkzNgwICePXv26dNnrwKXq666qnPnzp07d44v1ZJfs2bNbr/99rD93//+t/iX/YXo2rVr2HjiiSfS09OLPjg3N3fq1Km7nZjf3/72t/gKy7t59tlnd+7cGaZ4DRs2DDeGX4y8vLx33nkn6qbvvPNOuKLLm2++Gd+4byd27ty5Zs2aQRAsXLiw0JW+w7Oefvrpp59+es2aNVFXLqZ9K3Lu3Lnh9/maa64peHxCQsKtt94azgeamZm5/0UCsA8EiAAAlH3x0DArK6vQA0aPHh21aGzcX/7yl9WrVxfc/sADD4QLyx555JEXXHBBuLFjx47HHntsGOE98MADhV7w6aeffv/992fMmFGvXr34ZHnFUbVq1a+//vrrr79+//33Cz0gPnI2PoKVuMGDBzdt2jQIgo0bN1522WXbtm0r4uBrrrkmJSUlCIJatWoVujBIenr6Qw89VHD7jz/+GB9se8899+S/e9i49957Cx3+nJaWdvvtt8+YMWPmzJndunXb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AAAiCRABAAAAgEgVSrsAgD274f3FYxeklHYVAAAA/HLFnjq3tEsoNXogAgAAAACRBIgAAAAAQCQBIgAAAAAQSYAIAAAAAEQSIAIAAAAAkQSIAAAAAEAkASIAAAAAEEmACAAAAABEEiACAAAAAJEEiAAAAABAJAEiAAAAABBJgAgAAAAARBIgAgAAAACRBIgAAAAAQCQBIgAAAGJmIjQAACAASURBVAAQSYAIAAAAAEQSIAIAAAAAkQSIAAAAAEAkASIAAAAAEEmACAAAAABEEiACAAAAAJEEiAAAAABAJAEiAAAAABBJgAgAAAAARBIgAgAAAACRBIgAAAAAQCQBIgAAAAAQSYDI7qZMmdKvX79+/frdfffdpV3LIeejjz4KP5yPPvqotGvZg3HjxoWlzpgxYz8v9TN6agAAAKDECRABAAAAgEgVSrsAYL/cfffdGzZsKFeu3OjRo0u7FgAAAKAMEiDCz9vWrVvT09PLly+/2/bWrVufffbZQRA0bty4lEoDAAAAygIBIpRNXbp06dKlS2lXAQAAAPzsmQMRAAAAAIgkQOTnJzMzMzMzM2rvtm3bsrOzD25FB1XRjw8AAABQsgxhZq9lZGRMnjx53rx569aty8jIqFq1aoMGDTp37ty7d+969eoVPH706NETJkwIguC+++4rdFDt+vXrr7322iAIunXrdu+998a3T5o0aeTIkUEQDB8+vE2bNmlpaW+++eZXX32VlpY2YsSIVq1aTZs27emnnw6C4KGHHurUqdP06dPfe++95OTkIAgSExObNGnSokWLiy66qFGjRlHPsnbt2ilTpnz//fepqalZWVnVq1evW7duo0aNevfuffTRR5fcZ7Yv9yr68bdu3frAAw/ED87Ly+vXr18QBLVr1x4zZkwQBO+++27YuOOOO3r06FHw+mlpaZ9++ul//vOf1NTUnTt31q5du1WrVqecckq3bt0SEhL26tFisdjs2bNnzZq1dOnSLVu2VK1atVGjRr/61a/69u1bp06dffq0AAAAgEOFAJG9M2PGjJdffjkrKyu+5aeffvrpp59++OGHCRMmDBw48MILLzwQ901JSbn33ns3b94cdcDrr7/+3nvvxX/csWPH8uXLly9fPn369GuuuaZPnz67HZ+Xl/faa69NnDgxFovFN6anp6enpy9duvSzzz476qij/vSnP1WpUmX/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6xcEQe3atceMGRMEwbvvvhs27rjjjh49ehTnlNGjR0+YMCEIgvvuu6/Qccfr16+/9tprgyDo1q3bvffeu29l7CYjI2Py5Mnz5s1bt25dRkZG1apVGzRo0Llz5969e9erV6/EP96irV27dsqUKd9//31qampWVlb16tXr1q3bqFGj3r17H3300VFnFfOVHbgyDsSL201GRsbEiRO/+OKLjRs35ubmNm7cuEWLFhdeeGGTJk2inmJv3+ykSZNGjhwZBMHw4cPbtGmTlpb25ptvfvXVV2lpaSNGjGjVqtXefIQAAABAKRMgFtfrr7/+3nvvxX/csWPH8uXLly9fPn369GuuuaZPnz67HT9v3rznn38+LS0tvmXnzp2bN29euHDhpEmTLrnkkksuueQgln/AzZgx4+WXX87Kyopv+emnn3766acffvhhwoQJAwcOvPDCC4s4fW8/3iLk5eW99tprEydOjMVi8Y3p6enp6elLly797LPPjjrqqD/96U9VqlTZ7cSSfWX7XMYBtXjx4scffzz/M65YsWLFihUzZswYOnRo3759C56yn282JSXl3nvv3bx5c0k/CgAAAHCQCBCL5fPPP588eXLYq6tt27YNGjRISUmZP39+Tk5OXl7eK6+80qpVqzZt2sSPX7FixZ///OedO3cGQVCpUqXWrVvXqlVr69atK1asyMrKys3NffPNN5s1a9a9e/cgCFq2bPn73/8+CIKXX345PT09ISHhnnvuCYKgYsWKUfXswyl7tD/X/PTTT0eOHBlPyho2bNisWbOUlJQ1a9bEYrHs7Oy//e1vmZmZgwcPLvT0vf14izZ69OiPPvoobNesWbNZs2Y1atTIzMxcvXp1GJwtWbLkiSeeyN9rb29f2YErYx8U/8UlJye/8847WVlZhx12WPg5r1u3bt68eXl5eXl5eX/961+POuqo3boH7ueb3b59+4gRIzZv3lyrVq0WLVrUr1+/du3a+/m8AAAAwEEmQCyWMN7q16/fkCFDypcvH25MSUm57777UlNT8/Lypk2blj/heuWVV8IoqkePHtdee221atXC7Tt27HjppZemTZsWBMGbb74ZplG1atU68cQTgyAIB5yWK1cu/LEI+3DKHu3zNVevXj1q1KgwYzrqqKN+97vfxYe1ZmRkPPPMM3Pnzg2CYMKECcccc8wxxxxT8Ap7+/EWYd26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AABakT0QW152dvbFF188c+bMIAhefvnl119/vU+fPt27d6+oqNi8efOmTZvCx4YPH/6f//mf1StmZGSEhcmTJw8ZMiSRSOw3l4mqMmzYsJ49e27evHnfvn133nnnMccck5ubW1lZuWrVqpUrVyYSibS0tDZt2tR5Ikdju9GvX7+JEyfee++9YQA3fvz43r179+nTZ8uWLevXr0/OXPv2t789cuTIBo9iU6Smpn7rW9+aPXt2IpGYMmVK+KlTUlI2bty4atWqnTt3xmKxkSNHhquAZ82aVV5eftxxxw0cOLDJX1nLduMgf3H7deh8swAAAEArEiAeEBdffPGOHTtee+21ZvScnAAAIABJREFURCKxd+/eVatWrVq1Knk3Fot9+ctfvu6668LpXUnHHXdc+NjChQsXLlzYpUuX/QZAUVXS0tJuvPHG2267raioKFwPW31JbCwW+9nPfvbwww/XmUM1oRtnnnlmWlra/fffX1pamkgkNmzYUP2sj9TU1Msuu+y8885rwMg115VXXrlx48YFCxbU/tTZ2dnXXHPNgAEDJk6cWFlZuWvXrr/97W+JRCJM7pr2lbV4Nw7yF7dfh843CwAAALQWAeIBEYvFfvKTn5x//vkvvPDChg0bduzYsWvXri5dunTv3r13795nnnlmv379ate6+OKLgyB488038/Pz27Zt27Nnz/02VE+VnJyc+++///nnn//44483b96cXCp75JFH/vjHPx41atTDDz/c2HfW4+tf//ro0aPnzJkzb968zZs37969OzMzs3v37nl5eaeffnrXrl0b8pLma9u27aRJkz744IM5c+Zs2rRp+/btHTp06Nu375gxY/7jP/4jNTU1CIKf//znM2bM2LZtW2ZmZrdu3cKKTfvKWrwbB/+L269D5JsFAAAAWktsv1uqcXgoLS3dtGlTWlpa7969w/3++FzwxYXy515e+dmM1u4FAI3T40r/nllTSUlJWVlZenp6cu8RWkpBQUHyP206d+7cwIUjNFBFRUVxcXG7du2ysrJauy+Hm+Li4oqKirCckZGRnp7e2j06rCQSiYKCgnApWGv35XBTVlZWUlISltu3b9+xY8fW7tHhprCwsKqqKisrq127dq3dl8AMxC+QDh06hItk+XzxxQEAAACtyynMAAAAAEAkASIAAAAAEEmACAAAAABEEiACAAAAAJEEiAAAAABAJAEiAAAAABBJgAgAAAAARBIgAgAAAACRBIgAAAAAQCQBIgAAAAAQSYAIAAAAAEQSIAIAAAAAkQSIAAAAAEAkASIAAAAAEEmACAAAAABEEiACAAAAAJEEiAAAAABAJAEiAAAAABBJgAgAAAAARBIgAgAAAACRBIgAAAAAQCQBIgAAAAAQSYAIAAAAAEQSIAIAAAAAkQSIAAAAAECktq3dAYD9Sxs9LRg2NSMjIz09vbX7clhJJBIFBQVBEHTt2jUWi7V2dw4rZWVlJSUlYTk1NbVTp06t3aPDTWFhYVVVVadOnVJTU1u7L4eVqqqqwsLCsByLxbp27draPQIAoPWZgQgAAAAARBIgAgAAAACRBIgAAAAAQCQBIgAAAAAQSYAIAAAAAEQSIAIAAAAAkQSIAAAAAEAkASIAAAAAEEmACAAAAABEEiACAAAAAJEEiAAAAABAJAEiAAAAABBJgAgAAAAARBIgAgAAAACRBIgAAAAAQCQBIgAAAAAQSYAIAAAAAEQSIAIAAAAAkQSIAAAAAEAkASIAAAAAEEmACAAAAABEEiACAAAAAJEEiAAAAABAJAEiAAAAABBJgAgAAAAARBIgAgAAAACRBIgAAAAAQCQBIgAAAAAQSYAIAAAAAEQSIAIAAAAAkdq2dgcA9u+a55bN+GhLa/cC4GBI/OHs1u4CAAD8f8xABAAAAAAiCRABAAAAgEgCRAAAAAAgkgARAAAAAIgkQAQAAAAAIgkQAQAAAIBIAkQAAAAAIJIAEQAAAACIJEAEAAAAACIJEAEAAACASAJEAAAAACCSABEAAAAAiCRABAAAAAAiCRABAAAAgEgCRAAAAAAgkgARAAAAAIgkQAQAAAAAIgkQAQAAAIBIAkQAAAAAIJIAEQAAAACIJEAEAAAAACIJEAEAAACASAJEAAAAACCSABEAAAAAiCRABAAAAAAiCRABAAAAgEhtm/+KiRMnbt++PQiCk0466frrr4967NVXX/3zn/8clm+77bbRo0dHPXnHHXfMmzcvCIJ+/folqxwg119//fLly4MgeOKJJzp06NCQKjNnzpw5c2YQBD/72c/Gjh17QLsHAAAAAK2rBWYgjhgxIiwsXbq0nsc+/vjjZHnBggVRjyUSiTDRC4Jg+PDhze8eAAAAANBkLRAgJmO+/Pz8HTt21PlMIpGoHiB+9NFHUW/btGnT7t27a7wZ+Dy6/vrrr7jiivHjx7d2RwAAAICma4ElzNVjvqVLlx555JG1n1m9enUyFgxTwm3btnXv3r32k8uWLQsLsVhs2LBhze9eixs4cOA3v/nNIAh69uzZ2n2BQ1pxcfGuXbtSUlJauyMAAABA07VAgJidnd2zZ8/NmzeHAeLJJ59c+5nk9MOOHTuGSeKCBQvCGK6GZID4pS99qWPHjs3vXosbPXp0PRs4AgAAAMDhpGVOYU5OQozaBjG5Zvniiy8OC1HbICbfYP0yAAAAALS6lgkQk+eofPbZZ2VlZTXulpeXh7Fg9+7dTzvttHbt2gVBsGjRong8XuPJkpKSjRs3huUDFyDu2bNnz549B+jlNZSWllZUVByctupXUVGxd+/eRCJxGLcYOpjfb4s0eiA6/IUafAAAAOCAaoElzNXDvn379i1fvnzUqFHV7y5ZsqSqqioIglGjRrVv337o0KELFy4sKytbunRpjV0Oly9fHkYesVjsmGOOqdHK7t2758yZM2/evM2bN+/evTsjI6N79+7HHnvsaaedVufGi6+88sq0adOCIPj9738/aNCgnTt3Pv744/Pnz9+5c+fUqVNzc3Pr/1B79uy59dZbV69eHX7A2267rX379kEQPPPMM48++mgQBD/72c/Gjh2bfP7111//4x//GATBr3/965EjR77xxhvPPvvsunXrgiBIS0vr1atXTk7Ot7/97R49ekS1uHXr1hdffHHevHk7duxIT0/v27fvN77xjVNPPTUWi1144YUVFRUnnXTS9ddfX3+3Q5dddllxcXFeXt6kSZPWrl376KOPLlq0qKqqKiUlpUuXLjk5OSeddNIpp5wSi8Wi3rBp06ZXX311yZIl27ZtKykp6dixY3Z2do8ePU477bRkXtyyLSYSiXffffftt99euXJlYWFhRkZGjx49hg4detZZZ3Xt2rX28838fkMH80fV8LqNHYrmD37LjkNxcfGkSZOSD8fj8XPOOScIgi5duoT/2wEAAAA+R1omQOzcuXOfPn02bNgQrkGuESAm1y8fe+yxQRDk5eUtXLgwXMVcI0BMrl/u379/ZmZm9Vtz58697777SkpKkleKioqKiopWrFgxa9asiy+++MILL6ynh1u2bLn55psLCgoa+IlKSkpuu+222ulhAz3yyCPPPvts8s/y8vLVq1evXr36jTfeuOqqq84888zaVf75z38+8MADyemKFRUVixcvXrx48Zw5c2666aaGN13D//zP//zud7+rrKwM/4zH4/n5+fn5+R9++OHs2bNvvvnm7OzsGlXi8fhDDz30j3/8o/r8tV27du3atWvlypX//ve/Bw8efPvtt3fo0KGlWgyCYPPmzb/73e/CAU+OwK5duz799NNZs2ZdcMEF48aNqyf/auz3GzrIP6oG1m3OUDRt8FtxHAAAAIBDX8sEiOEq5mSAWONWeIJKLBYLZ67l5eU9/PDDYYB4+eWXV38yeYJKjfXL//znP6dNm5bMs4466qi+fftu2bJl48aNiUSioqLiscce27Nnz5VXXlln38rKyqZOnVpQUNC5c+ecnJxu3bp16dKlns9SWlp62223rVq1qmnp4VtvvTVnzpxwvtXRRx/dvXv3LVu2LFiwoLKyMh6PP/DAA7m5uYMGDape5bXXXrvnnnvCcmpqam5ubtu2bVetWlVaWvrpp5/ecssttZd7N8S2bdumTp0axkmpqakDBgyorKxcu3Zt+LZVq1b94he/uPvuu2scVvPwww+/8MILYTkrK6tv376dOnXas2fPhg0bdu7cGU4U/a//+q/qU8ya2eKGDRtuvvnmoqKi8M9u3br169evuLh43bp15eXl8Xj8ySef3LZt289+9rM6g7PGfr+hg/yjamDd5gxF0wb/QIxDdnb2L37xiyAI7rvvvl27dsVisRtvvDEIgnD7AgAAAODzpSUDxBdffDFMl/bt29emzf/bXTE/Pz8MFgcOHBhOKuzXr1/Xrl0LCgrWrl1bWFjYuXPn8Ml9+/atWLEiLFcPEDds2HD//feHAcfgwYNvuOGG5JrK3bt3//d///cHH3wQBMGsWbNGjRpVY/Jj6NFHH926dev5559/ySWXpKWl1f9BwvRw5cqVTUsPgyAI08Nzzjln/PjxKSkp4cUtW7bcdttt27Zti8fjr7/+evUAsays7KGHHgrLZ5111sSJE8NaiUTi+eeff/jhh9evX9+oDiRt2rQpCIKUlJQJEyaceeaZ4WsrKipmz549Y8aMRCKxffv2p59+evz48ckqmzdv/sc//hGWv/e975111llt2/6/H0kikXjzzTf/9Kc/VVVVLViwYNeuXbUjsya0WFVV9Yc//CGMzHJycn784x8nF/PG4/Ennnji6aefjsfjb7755siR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XE5OTo3Defe7orlRLSZ3fmxySNoEB+1H1SgtMhSNGvxDcxwAAACAQ00LB4hDhw4N86Y1a9aEE9nqXL8cSq5i/uCDD8J5iykpKUOHDq3+zNFHHx2+cMWKFStXrqzzPfn5+e+//35Yjjq+tlH69++fPM32wQcfDE9JPkCGDRsWpjkff/zxzp07az8Qj8f//e9/N/n9//jHP6JuPfvss8k+hIUNGzaE+eCQIUP69u1bZ639xluNarFPnz7hvLbly5fX8+a//vWvt9xyyy233JJMwZqjVX5U+9UiQ9GowT80xwEAAAA41LRwgJiWljZw4MAgCPbt2/f666+HE/qS0xJrSAaIb775ZkVFRRAEAwcOrH6URxAE6enpY8aMCcuPPvpo7V3YEonEjBkzKisrw0Ck/vNkG+7SSy/Nzs4OgmDXrl2PPfZYi7yzTllZWeEHrKqqeuaZZ2o/8Oqrr+bn5zf5/YsWLfrwww9rX//www/nz58fhrbnnntueDE5+OXl5XW+be3atW+//XYLthiLxb7+9a+HH3/atGl1trt8+fKnnnpq8eLF27Ztq+eU4YZrrR9V/VpkKBo1+IfmOAAAAACHmhYOEKuvYg7XL+fk5GRlZdX55BFHHNGvX7/qx0HUWL8cuuiii8JjHBYtWnTLLbdUn6ZXUlIyZcqUcNVtLBYbN25cS32KtLS073//+2H55ZdfXrFiRUu9ubZLL720ffv2QRC88MILDz300L59+5K3XnjhhXvvvTecohjuXteE9995550vv/xy8rXxeHzWrFnJc37POOOM5NLUnJycsIlly5YlJ5Amaz3//PM333xzWVlZeKWwsLD5LQZBcN5554Xb/y1YsODGG2+svl47kUi8++67v/rVr8J5kd/61reSQ9FMrfKj2q8WGYpGDf7BGYd4PB4VSQMAAACHvpY/3nf48OFPPvlk8s+o9cuhvLy8devWJf+sc65iv379Jk6ceO+99wZB8Omnn44fP7537959+vTZsmXL+vXrk9Omvv3tb4ebKraUr371q8cff/wHH3yQSCSmTZs2derUpuV3+9WnT58f/vCHd999dyKReO655/75z38OHDiwbdu2K1eu3L17d0pKyiWXXPL444834cTbdu3a9ezZc926ddOnT3/44Ydzc3OrqqrWrFkTzvcMgqBr164XX3xx8vnU1NRvfetbs2fPTiQSU6ZMOeaYY3Jzc1NSUjZu3Lhq1aqdO3eGO1cuXLgwCIJZs2aVl5cfd9xx4ZzTprUY5sjXXXfdlClT4vH42rVrr7766tzc3O7du5eXl69fvz65mHfs2LHJqXPN11o/qvo1cyiaMPgHehwyMjLCwuTJk4cMGZJIJA5mIAsAAAC0iJYPEIcMGdKuXbtw2WPUCSpJeXl5s2bNCsspKSlHH310nY+deeaZaWlp999/f2lpaSKR2LBhQ/XDIlJTUy+77LLzzjuvRT9HEATB1VdfvWjRovLy8jVr1rzwwgstGGDVMHbs2Hg8Pn369IqKirKyskWLFoXXU1NTr7322uTpt+FExYZLSUn5zW9+M3ny5GXLlpWXly9ZsqT63f79+99888015odeeeWVGzduXLBgQRAEn3zyySeffJK8lZ2dfc011wwYMGDixImVlZW7du3629/+lkgkqgeITWgxCILjjz/+V7/61R//+MedO3cmEomVK1dW35Kvbdu2Z5xxxve+972Wmn4Yaq0fVf2aMxRNG/wDOg7HHXdcuL3pwoULFy5c2KVLFwEiAAAAfO60fICYmpo6ePDgMLxITU2tcShKDUOHDk1LSwuXNw4ePLiegOzrX//66NGj58yZM2/evM2bN+/evTszM7N79+55eXmnn356165dW/yDBEFw5JFHXnrppQ899FAQBI8//viJJ54Ybox4IHzjG9845phjnnvuufnz5+/cubNTp07Dhw+/4IIL+vXr984774TPRC0Gr0dWVtZvf/vb119/fe7cuZ999tmePXuysrL69+//ta99bezYsbXnVLZt23bSpEkffPDBnDlzNm3atH379g4dOvTt23fMmDH/8R//EU6B/PnPfz5jxoxt27ZlZmZ269atmS2GRo0adf/99//rX//64IMP1q1bV1xcnJWV1bNnz5ycnLPPPrt2Ky2iVX5U+9WcoWja4B+4cQgnPL755pv5+flt27bt2bNnk18FAAAAtJZYuKUah7KZM2fOnDkzCIIbbrjha1/7WkOqXHbZZcXFxWlpadWXkx9QB79Fkr4Ig58/9/LKz2a0di+A/0+PK1vzXyEKCwurqqo6derU2P09qF9VVVVym+NYLNZa/++0w1hJSUlZWVl6enpyow9aSkFBQfI/bTp37hxu9ExLqaioKC4ubteuXRPmNFC/4uLi5KZDGRkZ6enprd2jw0oikSgoKAhX1LV2Xw43ZWVlJSUlYbl9+/YdO3Zs7R4dbsJ/3c3KymrXrl1r9yU4IDMQaaxf//rXBQUFsVhsypQpNQ6hDv95lzzIYtCgQa3URwAAAAC+oA7IqSA0SteuXdesWbN69erXX3+99t1XX301PI136NChB2glLwAAAABEMQOx9Z122mmvvfZaZWXlAw88UFhYeMopp2RnZ5eXl2/evHnu3Lkvv/xyeD7G9773vdbuKQAAAABfOALE1pebm3vdddf9/ve/j8fjTzzxxBNPPFHjgZSUlB//+Me5ubmt1EEAAAAAvrgEiIeEk046qVevXn/7298++OCD6tfbtm2bl5d36aWX9u/fv/V6BwAAAMAXlwDxUNG/f/9f/vKXe/bs2bJly9atW2OxWJcuXQYMGFD7WJWGOOGEE0pLSw/mST0Hv0WSDD4AAABw4AgQDy2ZmZkDBw4cOHBgM9/zwx/+sIV6dOi2SJLBBwAAAA4cpzADAAAAAJEEiAAAAABAJAEiAAAAABBJgAgAAAAARBIgAgAAAACRBIgAAAAAQCQBIgAAAAAQSYAIAAAAAEQSIAIAAAAAkQSIAAAAAEAkASIAAAAAEEmACAAAAABEEiACAAAAAJEEiAAAAABAJAEiAAAAABBJgAgAAAAARBIgAgAAAACRBIgAAAAAQCQBIgAAAAAQSYAIAAAAAERq29odANi/tNHTgmFTMzIy0tPTW7svh5VEIlFQUBAEQdeuXWOxWGt357BSVlZWUlISllNTUzt16tTaPQIAAGgiMxABAAAAgEgCRAAAAAAgkgARAAAAAIgkQAQAAAAAIgkQAQAAAIBIAkQAAAAAIJIAEQAAAACIJEAEAAAAACIJEAEAAACASAJEAAAAACCSABEAAAAAiCRABAAAAAAiCRABAAAAgEgCRAAAAAAgkgARAAAAAIgkQAQAAAAAIgkQAQAAAIBIAkQAAAAAIJIAEQAAAACIJEAEAAAAACIJEAEAAACASAJEAAAAACCSABEAAAAAiCRABAAAAAAiCRABAAAAgEgCRAAAAAAgkgARAAAAAIgkQAQAAAAAIgkQAQAAAIBIbVu7AwD7d81zy2Z8tKUJFRN/OPsAdAcAAAC+QMxABAAAAAAiCRABAAAAgEgCRAAAAAAgkgARAAAAAIgkQAQAAAAAIgkQAQAAAIBIAkQAAAAAIJIAEQAAAACIJEAEAAAAACIJEAEAAACASAJEAAAAACCSABEAAAAAiCRABAAAAAAiCRABAAAAgEgCRAAAAAAgkgARAAAAAIgkQAQAAAAAIgkQAQAAAIBIAkQAAAAAIJIAEQAAAACIJEAEAAAAACIJEAEAAACASAJEAAAAACCSABEAAAAAiCRABAAAAAAiCRABAAAAgEhtW7sD8PmQn58/f/78VatWFRUVlZeXZ2VldenSpUePHieccELnzp1bu3etY8GCBc8880wQBKeffvrJJ5/c2t0BAAAADggBIuxHQUHBU089NWfOnKqqqtp377vvvpEjR1511VW9e/dujd61psLCwsWLFwdBkJeX19p9AQAAAA4US5ihPu+8887VV1/90ksvVU8P09LSkuV9+/Z99NFHP/3pT994441W6iMAAADAAWQGIkRauXLl73//+3g8HgRB586dv/Wtb40ZM6Zbt26pqamlpaU7duz48MMPZ89O+pGNAAAgAElEQVSeXVhYuHfv3j/96U+9evUaNGhQa/caAAAAoCWZgQiRHnzwwTA97NOnz7Rp0y666KLevXunpqYGQdChQ4d+/fpdeOGFDz744DHHHBMEQTweT6aNAAAAAIcNASLUbfv27UuXLg3LN9xwQ2ZmZp2Ppaam/uIXv+jYsWMQBFu3bp0/f/7B7SYAAADAgSVAhLqtX78+LGRlZfXr16+eJ7OysoYPHx6WP/3004PSOwAAAICDxB6IULe9e/eGhUQisd+Hx4wZU1lZGQRB9+7dq1+fPHlyaWnpwIEDr7zyyvLy8n/84x/z58+vqKjo0KHDEUcckZOTE26qWP/LCwoK3n///ZUrV+7atSszM7NHjx5Dhw499thj99urplVMJBKffPLJhx9+uG3btvLy8iOOOCI3N/eEE07o0qXLfltcsmTJe++9l5+fX1VV1bNnz5ycnFNOOSUlJWW/FQEAAIBDlgAR6nbUUUeFheLi4nfeeefEE0+s5+GTTz755JNPrn196dKlxcXF7dq127hx4x133LF169bqd994441HH3307LPPvvzyy9u2reN/jHv37p0xY8aLL75Ye2vFvn37TpgwIS8vr87+NLni6tWr77nnnlWrVlW/+K9//evBBx88//zzL7nkkjr7GQRBUVHRH//4x9oruJ944onrrrtu6NChddYCAAAADn2WMEPd+vTpk5xzN3Xq1L/+9a/FxcVNe1VJSclvfvObZHqYkpISi8XCcjwef+655yZPnlw76SstLb311ltnz56dvJWenp6suH79+jvuuOOVV16p3VyTKy5atOimm25KpoexWKxDhw5huaqq6qmnnrrrrrvqPCWmpKTkl7/8ZZgedurUKTc3N9wUMtwXcsqUKbt27WrkmAEAAACHCjMQoW6pqanjx4+fOnVqEASVlZVPPvnk008/PWzYsOOOO2748OEDBgxIRnL7tXz58rBwwgknnHvuubm5ufF4fOXKlbNmzQpDt/nz58+ZM+eb3/xm9Vr33HPPsmXLgiBIS0u79NJLw8XOe/fuXbt27WOPPbZkyZJ9+/ZNnz69X79+Q4YMaX7FvXv33n333eXl5UEQ5OTkTJgwYdCgQenp6UVFRa+88spTTz1VUVHxwQcfvPTSS2effXaNDzhr1qx4PD5o0KBrr722T58+4TroN9988y9/+UtFRUVRUdFLL700bty4pn4VAAAAQGsSIEKksWPHBkEwbdq0MFbbt2/fokWLFi1aFARBRkbGsGHDRowYMXz48H79+jUkTLzwwgu/+93vJp8M6z7yyCOzZs0Kl/p+/etfb9++fXh34cKFb731VhAEHTp0mDp1as+ePcPr7du3P/rooydPnnzvvfe+/PLLiURi2rRpf/rTn5KvbXLF5557rqCgIAiCUaNG3XzzzWlpaeH1rKys73znO926dbv77ruDIHjqqadqB4jxeHzEiBGTJk1KLnCOxWJjx44tKyubPn16EAQ11kQ3wbTzjp56xpcyMjLS09Ob+SoAAACgUSxhhvqMHTv2gQcemDhxYm5ubvWUsKSk5P3333/ggQd+8pOfXHXVVX//+9/rX6V71FFHjRs3rkbOGIvFrrjiijDj27Vr10svvZS89fzzz4eFiRMnJkPA6hXHjx+fnZ0dBMG6detWr17dzIq7d+9+9tlnwweuuuqqZHqYdOqpp/bq1SsIgsLCwm3bttV+7YQJE2pvjzh69OiwkJ+fX8/gAAAAAIcyASLsR1ZW1jnnnBNug3jTTTedffbZNaYcbt++/fHHH//Rj360YMGCqJdccMEFdR5G3KZNm4suuigsz5s3LyxUVlaG8xxTU1PDWZC1paWlnXDCCWF58eLFzay4cOHCsrKyMPIL1yDXdtVVV02YMGHChAm1p1sOGjSof//+tasceeSRdb4KAAAA+ByxhBkaqmPHjieccEKYvhUXFy9evPj999//8MMPS0pKwkl8t99++69//esRI0bUrjt48OCo1yZPKE7OB1yzZk1FRUUQBAMGDKioqAjLtSXPiV6/fn0zK65YsSIs5ObmRvUzLy8v6uzmcHLiAVU+75rKz2YUBkHhgW7pi2prA56hySqDoKS1+3BI6XFlorW7AAAANIIAEZqiU6dOJ5544oknnlhRUTFr1qzwjJFEInHvvff++c9/rj3ZsHv37lGv6tatW0pKSjweLy0traysbNeuXXI19NKlSy+++OL9diZ5PHSTKxYWFu63n/VoWi0AAADgc8ESZqhDPB7funXr1q1bt2/fXv+Tqamp3/nOd6699trwz40bN65bt67GMykpKbV3FUxq06ZNZmZmWA5PayktLW1UbysrK8NCkyuG7YazLBv1hlBqamoTagEAAACfC2YgQh2qqqq+//3vB0HQrl27p59+er+HLJ900kmPPPLIjh07wsNJamwIGI/HCwoKwqNLaisvLy8qKgqPIsnIyAiCIHnQcF5e3oUXXrjf3oa1mlMxWQgPYgYAAABIEiBCHdq3b9+lS5ddu3ZVVlZu27YtuWlgPTp06BAW6kwbt2zZEhUgbtq0KSx06dKlTZs2QRB07do1vJJIJIYNG9bwbje5YrJvW7dGboW3ffv2tWvXBkHQu3fvg7DpIQAAAHCIsIQZ6ta3b9+w8Nxzz+334aKiouSBJMmK1b3xxhtRdf/1r3+FhSFDhoSF/v37h4uCV61alVxcXNv7778/c+bMmTNnJlO/JldMHuTy4YcfJhJ1H27w1FNPTZ48efLkyclPCgAAAHwRCBChbuecc05YePnllz/66KN6nkwkEg8++GCYu/Xp06fG+uXQG2+8sWXLltrXt27d+sorr4TlM844Iyy0bdv2+OOPD092fuKJJ+pstLCwcOrUqTNnznz++ee7dOnSzIojRozo2bNnEAQbNmx48803a9favXv3e++9F86vbNTcRgAAAODzToAIdfvyl78cTglMJBJ33HHHE088UVJSUvuxTZs23X333cnQ7YorrqjzbfF4/JZbblmzZk31i8uWLbvpppvi8Xi4a+HIkSOTty644IJwKfSzzz77l7/8JXwmqaCg4LbbbisrKwuCYOzYse3bt29mxZSUlAkTJoTl6dOnv/vuu9VrlZWV3X333eGRzSNGjGjaQSsAAADA55Q9ECHSzTfffPPNN2/YsCEej//tb3/7+9//PmDAgN69e3fo0KGqqmrXrl07duyongmef/754QTAGlJSUtq3b5+fn3/DDTcMGzZs8ODBlZWVK1euXLJkSRjwpaSkjB8/vnqVAQMGXHzxxTNnzgyCYM6cOYsWLRozZkz37t3Ly8s/++yzt99+OzxAuX///pdffnmLVDz++OOPPfbYjz76qKys7K677ho+fPjgwYO7du26devWf//737t27QqCIDMzM3neNAAAAPAFIUCESFlZWXfeeef999//1ltvhbMIV6xYsWLFitpPtm/ffty4ceedd16d72nXrt3tt98+adKkkpKSBQsWLFiwoPrdtLS0G264oV+/fjVqXXLJJUEQPPHEE4lEYuvWrc8++2yNB/r37/+rX/0qeXhL8yveeOONU6ZMWbhwYRAEixcvXrx4cY3R+OlPfxp1FAwAAABwuBIgQn2ysrKuv/76c84554033pg3b9727dtr3D3qqKOOP/74b3zjG0cccUQ97xk8ePC0adMeffTRd999N3m8SYcOHcaMGXPppZdGpXKXXHLJV77ylaeeemrBggXhuuNwumK/fv0uuOCCr33ta3We+Nzkih06dLjjjjvmzp374osvrly5MnmaSnZ2dtjP2pkjAAAAcNiLRZ24CtS2Z8+eoqKi3bt3Z2ZmduvWLTzyuB6XXXZZcXFxWlrak08+GV6pqKjYtm1bSUlJp06dunfvnpKS0pB24/H49u3bi4uLs7KyunXr1qZNQ3cvbXLF3bt35+fnx+PxXr16paen1/lMYWHhxo0bgyA46qijojLQJUuWhLMsc3NzG9h0nfLnXl752YzmvAE4dPS4sgX+3aOwsLCqqqpTp077/UcxjVJVVVVYWBiWY7FY165dW7tHh5uSkpKysrL09PSMjIzW7svhpqCgIPmfNp07d27b1lSJllRRUVFcXNyuXbusrKzW7svhpri4uKKiIixnZGRE/bs3TZNIJAoKCsJZEa3dl8NNWVlZ8pyA9u3b2yu/xYX/upuVldWuXbvW7ktgBiI0TmZmZmZmZnPekJqa2qdPn8bWSklJ6dGjR48ePQ5axY4dO+73/wB07ty5c+fO9T/jyGYAAAD4vHMKMwAAAAAQSYAIAAAAAEQSIAIAAAAAkQSIAAAAAEAkh6jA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m99Wo4a0Z8+eYVvr168fN25cLBarXuXdd99N/uQ++uijGgFifn7+O++8EwRBSkpKnz59DtBAAQAAAIcgS5hbTHFx8Zo1a8LyCSec0Ki6X/3qV8NCQUHBpk2bgiA48sgjzzrrrLPOOqtDhw5hyBj++Y1vfKNG3ZKSkl/+8pdhetipU6fc3NyOHTuGt7Zu3TplypTwrOfqSktLb7311tmzZyfTw/T09GSctH79+jvuuOOVV16J6m0ikfjtb38bBnmpqak9e/ZMS0vb72dctmzZDTfcUD3qCj9aaN26db/85S/DiKoFG22mtWvX/uEPfwhDsY4dO+bm5iajxs2bN9955521x7bOnk+bNi2ZHt555509evRokbYaO6Q5OTlHHHFEmDivX7++xtuqv6d6eF3jytChQ6u30oIDBQAAAByazEBsMWvXrk0kEmGAkpyi1UCdOnXq3bv3xo0bw8XLvXr16tOnz9VXXx2uEi0tLW3Tpk34Z22zZs2Kx+ODBg269tprw3bDdb5/+ctfKioqioqKXnrpperrc4MguOeee8JzotPS0i699NIxY8Z069Zt7969a9eufeyxx5YsWbJv377p06f369evzoljL7744rx58wYNGvSDH/xgwIABNSay1Wn37t133XVXSUlJOD7f+973RowYkZ2dXVRUtHTp0gcffHD79u3xePy///u/c3Jyevbs2SKNNt9jjz1WVVU1aNCgn/zkJ3379g3Hdu7cudOnTy8vLy8qKpo9e/Z+16rfe++9//znP4MgOOKIIyZPnlxnetiEtpo2pMcdd9yrr74aBMGiRYuqzzHcunVruFg+9Mknn+zbt6/6CuhkgDh69OgDNFAAAADAoUmA2GKKiorCQnZ2dhPirW7duoUBYvI9DRSPx0eMGDFp0qS2bf/ftxmLxcaOHVtWVjZ9+vQgCFatWlX9+YULF7711lvhbLWpU6cmo6X27dsfffTRkydPvvfee19++eVw3tyf/vSn2p9l7ty5o0ePvvXWWxv+MZ955pmdO3cGQXDUUUf95je/6datW3g9Kyvrq1/96jHHHDNp0qSVK1eWl5c//vjj119/fe03NKHR5quqqho5cuSkSZOSu/jFYrFTTz21tLT0vvvuqz22td13330vv/xymB7eeeeddWajTWuraUM6evToMEBcuHDh2WefnXzbkiVLwkJOTs7atWtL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" style="width:100.0%" alt="Bar chart of the share of references by category. Journal articles are 53% of the references of papers and 31% of those of speeches. Institutions as authors are 9% and 21%, speeches 1% and 14%, working papers and reports 18% and 13%, books and chapters 10% and 11%, others 8% and 11%.">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-categories-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure 1: Categories of the references cited in the 27 papers and 37 speeches.
+</figcaption>
+</figure>
+</div>
+</div>
+</div>
+<p>In this sample, papers cite mostly journal articles (53% of their references). In speeches, these are only 31%: publications of institutions (21%) and other speeches (14%) take much of the place. With an index of journal articles, we would have missed most of what speeches cite.</p>
+<p>The shares count references, so a document with a long bibliography weighs more. To give each document the same weight, compute the shares by document first.</p>
+<h2 id="step-5-which-works-are-shared">Step 5: which works are shared?</h2>
+<p>To count citations, the same work must be recognised from one document to another. A simple key joins the first author, the year and the first letters of the title:</p>
+<div class="cell" data-original.code="[&quot;normalise &lt;- function(x) {&quot;,&quot;  gsub(&quot;[^a-z0-9]&quot;, &quot;&quot;, tolower(stringi::stri_trans_general(x, &quot;Latin-ASCII&quot;)))&quot;,&quot;}&quot;,&quot;&quot;,&quot;usable &lt;- usable |&gt;&quot;,&quot;  filter(!is.na(first_author), !is.na(year), !is.na(title)) |&gt;&quot;,&quot;  mutate(&quot;,&quot;    short_title = substr(normalise(title), 1, 20),&quot;,&quot;    work = paste(normalise(first_author), year, short_title, sep = &quot;_&quot;)&quot;,&quot;  )&quot;,&quot;&quot;,&quot;usable |&gt;&quot;,&quot;  summarise(&quot;,&quot;    title = first(title),&quot;,&quot;    documents = n_distinct(doc),&quot;,&quot;    papers = n_distinct(doc[kind == &quot;paper&quot;]),&quot;,&quot;    speeches = n_distinct(doc[kind == &quot;speech&quot;]),&quot;,&quot;    .by = c(work, first_author, year)&quot;,&quot;  ) |&gt;&quot;,&quot;  arrange(desc(documents)) |&gt;&quot;,&quot;  slice_head(n = 8) |&gt;&quot;,&quot;  select(first_author, year, title, papers, speeches) |&gt;&quot;,&quot;  knitr::kable()&quot;]">
+<div class="sourceCode cell-code" id="cb12"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb12-1"><a href="#cb12-1" aria-hidden="true" tabindex="-1"></a>normalise <span class="ot">&lt;-</span> <span class="cf">function</span>(x) {</span>
+<span id="cb12-2"><a href="#cb12-2" aria-hidden="true" tabindex="-1"></a>  <span class="fu">gsub</span>(<span class="st">&quot;[^a-z0-9]&quot;</span>, <span class="st">&quot;&quot;</span>, <span class="fu">tolower</span>(stringi<span class="sc">::</span><span class="fu">stri_trans_general</span>(x, <span class="st">&quot;Latin-ASCII&quot;</span>)))</span>
+<span id="cb12-3"><a href="#cb12-3" aria-hidden="true" tabindex="-1"></a>}</span>
+<span id="cb12-4"><a href="#cb12-4" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb12-5"><a href="#cb12-5" aria-hidden="true" tabindex="-1"></a>usable <span class="ot">&lt;-</span> usable <span class="sc">|&gt;</span></span>
+<span id="cb12-6"><a href="#cb12-6" aria-hidden="true" tabindex="-1"></a>  <span class="fu">filter</span>(<span class="sc">!</span><span class="fu">is.na</span>(first_author), <span class="sc">!</span><span class="fu">is.na</span>(year), <span class="sc">!</span><span class="fu">is.na</span>(title)) <span class="sc">|&gt;</span></span>
+<span id="cb12-7"><a href="#cb12-7" aria-hidden="true" tabindex="-1"></a>  <span class="fu">mutate</span>(</span>
+<span id="cb12-8"><a href="#cb12-8" aria-hidden="true" tabindex="-1"></a>    <span class="at">short_title =</span> <span class="fu">substr</span>(<span class="fu">normalise</span>(title), <span class="dv">1</span>, <span class="dv">20</span>),</span>
+<span id="cb12-9"><a href="#cb12-9" aria-hidden="true" tabindex="-1"></a>    <span class="at">work =</span> <span class="fu">paste</span>(<span class="fu">normalise</span>(first_author), year, short_title, <span class="at">sep =</span> <span class="st">&quot;_&quot;</span>)</span>
+<span id="cb12-10"><a href="#cb12-10" aria-hidden="true" tabindex="-1"></a>  )</span>
+<span id="cb12-11"><a href="#cb12-11" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb12-12"><a href="#cb12-12" aria-hidden="true" tabindex="-1"></a>usable <span class="sc">|&gt;</span></span>
+<span id="cb12-13"><a href="#cb12-13" aria-hidden="true" tabindex="-1"></a>  <span class="fu">summarise</span>(</span>
+<span id="cb12-14"><a href="#cb12-14" aria-hidden="true" tabindex="-1"></a>    <span class="at">title =</span> <span class="fu">first</span>(title),</span>
+<span id="cb12-15"><a href="#cb12-15" aria-hidden="true" tabindex="-1"></a>    <span class="at">documents =</span> <span class="fu">n_distinct</span>(doc),</span>
+<span id="cb12-16"><a href="#cb12-16" aria-hidden="true" tabindex="-1"></a>    <span class="at">papers =</span> <span class="fu">n_distinct</span>(doc[kind <span class="sc">==</span> <span class="st">&quot;paper&quot;</span>]),</span>
+<span id="cb12-17"><a href="#cb12-17" aria-hidden="true" tabindex="-1"></a>    <span class="at">speeches =</span> <span class="fu">n_distinct</span>(doc[kind <span class="sc">==</span> <span class="st">&quot;speech&quot;</span>]),</span>
+<span id="cb12-18"><a href="#cb12-18" aria-hidden="true" tabindex="-1"></a>    <span class="at">.by =</span> <span class="fu">c</span>(work, first_author, year)</span>
+<span id="cb12-19"><a href="#cb12-19" aria-hidden="true" tabindex="-1"></a>  ) <span class="sc">|&gt;</span></span>
+<span id="cb12-20"><a href="#cb12-20" aria-hidden="true" tabindex="-1"></a>  <span class="fu">arrange</span>(<span class="fu">desc</span>(documents)) <span class="sc">|&gt;</span></span>
+<span id="cb12-21"><a href="#cb12-21" aria-hidden="true" tabindex="-1"></a>  <span class="fu">slice_head</span>(<span class="at">n =</span> <span class="dv">8</span>) <span class="sc">|&gt;</span></span>
+<span id="cb12-22"><a href="#cb12-22" aria-hidden="true" tabindex="-1"></a>  <span class="fu">select</span>(first_author, year, title, papers, speeches) <span class="sc">|&gt;</span></span>
+<span id="cb12-23"><a href="#cb12-23" aria-hidden="true" tabindex="-1"></a>  knitr<span class="sc">::</span><span class="fu">kable</span>()</span></code></pre></div>
+<div class="cell-output-display">
+<table class="caption-top">
+<colgroup>
+<col style="width: 11%">
+<col style="width: 4%">
+<col style="width: 69%">
+<col style="width: 6%">
+<col style="width: 8%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">first_author</th>
+<th style="text-align: right;">year</th>
+<th style="text-align: left;">title</th>
+<th style="text-align: right;">papers</th>
+<th style="text-align: right;">speeches</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Carney</td>
+<td style="text-align: right;">2015</td>
+<td style="text-align: left;">Breaking the tragedy of the horizon – climate change and financial stability</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">8</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Burke</td>
+<td style="text-align: right;">2015</td>
+<td style="text-align: left;">Global non-linear effect of temperature on economic production</td>
+<td style="text-align: right;">8</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Dell</td>
+<td style="text-align: right;">2012</td>
+<td style="text-align: left;">Temperature Shocks and Economic Growth: Evidence from the Last Half Century</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Parker</td>
+<td style="text-align: right;">2018</td>
+<td style="text-align: left;">The Impact of Disasters on Inflation</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">4</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">De Haas</td>
+<td style="text-align: right;">2019</td>
+<td style="text-align: left;">Finance and carbon emissions</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">6</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Acemoglu</td>
+<td style="text-align: right;">2012</td>
+<td style="text-align: left;">The Environment and Directed Technical Change</td>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Noy</td>
+<td style="text-align: right;">2009</td>
+<td style="text-align: left;">The Macroeconomic Consequences of Disasters</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">3</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Hong</td>
+<td style="text-align: right;">2019</td>
+<td style="text-align: left;">Climate Risks and Market Efficiency</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">1</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<p>The work cited by most documents is not an article but a speech: the one Mark Carney, then Governor of the Bank of England, gave at Lloyd’s of London in 2015. Papers and speeches share it. The next one, an article published in <em>Nature</em>, is cited by papers only.</p>
+<p>Then look for what the key misses. Two cases are frequent with grey literature. First, the same work with another year:</p>
+<div class="cell" data-original.code="[&quot;usable |&gt;&quot;,&quot;  filter(first_author == &quot;Carney&quot;, grepl(&quot;breakingthetragedy&quot;, work)) |&gt;&quot;,&quot;  count(work) |&gt;&quot;,&quot;  knitr::kable()&quot;]">
+<div class="sourceCode cell-code" id="cb13"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb13-1"><a href="#cb13-1" aria-hidden="true" tabindex="-1"></a>usable <span class="sc">|&gt;</span></span>
+<span id="cb13-2"><a href="#cb13-2" aria-hidden="true" tabindex="-1"></a>  <span class="fu">filter</span>(first_author <span class="sc">==</span> <span class="st">&quot;Carney&quot;</span>, <span class="fu">grepl</span>(<span class="st">&quot;breakingthetragedy&quot;</span>, work)) <span class="sc">|&gt;</span></span>
+<span id="cb13-3"><a href="#cb13-3" aria-hidden="true" tabindex="-1"></a>  <span class="fu">count</span>(work) <span class="sc">|&gt;</span></span>
+<span id="cb13-4"><a href="#cb13-4" aria-hidden="true" tabindex="-1"></a>  knitr<span class="sc">::</span><span class="fu">kable</span>()</span></code></pre></div>
+<div class="cell-output-display">
+<table class="caption-top">
+<thead>
+<tr class="header">
+<th style="text-align: left;">work</th>
+<th style="text-align: right;">n</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">carney_2015_breakingthetragedyof</td>
+<td style="text-align: right;">16</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">carney_2016_breakingthetragedyof</td>
+<td style="text-align: right;">1</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<p>One document dates the speech, given in September 2015, from 2016. Second, the same institution under several names:</p>
+<div class="cell" data-original.code="[&quot;usable |&gt;&quot;,&quot;  filter(grepl(&quot;^NGFS$|Greening the Financial System&quot;, first_author)) |&gt;&quot;,&quot;  count(first_author, sort = TRUE) |&gt;&quot;,&quot;  knitr::kable()&quot;]">
+<div class="sourceCode cell-code" id="cb14"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb14-1"><a href="#cb14-1" aria-hidden="true" tabindex="-1"></a>usable <span class="sc">|&gt;</span></span>
+<span id="cb14-2"><a href="#cb14-2" aria-hidden="true" tabindex="-1"></a>  <span class="fu">filter</span>(<span class="fu">grepl</span>(<span class="st">&quot;^NGFS$|Greening the Financial System&quot;</span>, first_author)) <span class="sc">|&gt;</span></span>
+<span id="cb14-3"><a href="#cb14-3" aria-hidden="true" tabindex="-1"></a>  <span class="fu">count</span>(first_author, <span class="at">sort =</span> <span class="cn">TRUE</span>) <span class="sc">|&gt;</span></span>
+<span id="cb14-4"><a href="#cb14-4" aria-hidden="true" tabindex="-1"></a>  knitr<span class="sc">::</span><span class="fu">kable</span>()</span></code></pre></div>
+<div class="cell-output-display">
+<table class="caption-top">
+<colgroup>
+<col style="width: 96%">
+<col style="width: 3%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">first_author</th>
+<th style="text-align: right;">n</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">NGFS</td>
+<td style="text-align: right;">18</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Network for Greening the Financial System</td>
+<td style="text-align: right;">7</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Network of Central Banks and Supervisors for Greening the Financial System</td>
+<td style="text-align: right;">2</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<p>No rule of the package can know that these are one body: that is for you to decide, in a table of names that you apply before computing the key.</p>
+<div class="cell" data-original.code="[&quot;aliases &lt;- c(&quot;,&quot;  &quot;Network for Greening the Financial System&quot; = &quot;NGFS&quot;,&quot;,&quot;  &quot;Network of Central Banks and Supervisors for Greening the Financial System&quot; =&quot;,&quot;    &quot;NGFS&quot;,&quot;,&quot;  &quot;European Central Bank&quot; = &quot;ECB&quot;,&quot;,&quot;  &quot;International Monetary Fund&quot; = &quot;IMF&quot;,&quot;,&quot;  &quot;European Environment Agency&quot; = &quot;EEA&quot;,&quot;,&quot;  &quot;International Energy Agency&quot; = &quot;IEA&quot;&quot;,&quot;)&quot;,&quot;&quot;,&quot;usable |&gt;&quot;,&quot;  mutate(institution = coalesce(aliases[first_author], first_author)) |&gt;&quot;,&quot;  filter(category == &quot;Institution as author&quot;) |&gt;&quot;,&quot;  summarise(references = n(), documents = n_distinct(doc), .by = institution) |&gt;&quot;,&quot;  arrange(desc(documents)) |&gt;&quot;,&quot;  slice_head(n = 8) |&gt;&quot;,&quot;  knitr::kable()&quot;]">
+<div class="sourceCode cell-code" id="cb15"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb15-1"><a href="#cb15-1" aria-hidden="true" tabindex="-1"></a>aliases <span class="ot">&lt;-</span> <span class="fu">c</span>(</span>
+<span id="cb15-2"><a href="#cb15-2" aria-hidden="true" tabindex="-1"></a>  <span class="st">&quot;Network for Greening the Financial System&quot;</span> <span class="ot">=</span> <span class="st">&quot;NGFS&quot;</span>,</span>
+<span id="cb15-3"><a href="#cb15-3" aria-hidden="true" tabindex="-1"></a>  <span class="st">&quot;Network of Central Banks and Supervisors for Greening the Financial System&quot;</span> <span class="ot">=</span></span>
+<span id="cb15-4"><a href="#cb15-4" aria-hidden="true" tabindex="-1"></a>    <span class="st">&quot;NGFS&quot;</span>,</span>
+<span id="cb15-5"><a href="#cb15-5" aria-hidden="true" tabindex="-1"></a>  <span class="st">&quot;European Central Bank&quot;</span> <span class="ot">=</span> <span class="st">&quot;ECB&quot;</span>,</span>
+<span id="cb15-6"><a href="#cb15-6" aria-hidden="true" tabindex="-1"></a>  <span class="st">&quot;International Monetary Fund&quot;</span> <span class="ot">=</span> <span class="st">&quot;IMF&quot;</span>,</span>
+<span id="cb15-7"><a href="#cb15-7" aria-hidden="true" tabindex="-1"></a>  <span class="st">&quot;European Environment Agency&quot;</span> <span class="ot">=</span> <span class="st">&quot;EEA&quot;</span>,</span>
+<span id="cb15-8"><a href="#cb15-8" aria-hidden="true" tabindex="-1"></a>  <span class="st">&quot;International Energy Agency&quot;</span> <span class="ot">=</span> <span class="st">&quot;IEA&quot;</span></span>
+<span id="cb15-9"><a href="#cb15-9" aria-hidden="true" tabindex="-1"></a>)</span>
+<span id="cb15-10"><a href="#cb15-10" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb15-11"><a href="#cb15-11" aria-hidden="true" tabindex="-1"></a>usable <span class="sc">|&gt;</span></span>
+<span id="cb15-12"><a href="#cb15-12" aria-hidden="true" tabindex="-1"></a>  <span class="fu">mutate</span>(<span class="at">institution =</span> <span class="fu">coalesce</span>(aliases[first_author], first_author)) <span class="sc">|&gt;</span></span>
+<span id="cb15-13"><a href="#cb15-13" aria-hidden="true" tabindex="-1"></a>  <span class="fu">filter</span>(category <span class="sc">==</span> <span class="st">&quot;Institution as author&quot;</span>) <span class="sc">|&gt;</span></span>
+<span id="cb15-14"><a href="#cb15-14" aria-hidden="true" tabindex="-1"></a>  <span class="fu">summarise</span>(<span class="at">references =</span> <span class="fu">n</span>(), <span class="at">documents =</span> <span class="fu">n_distinct</span>(doc), <span class="at">.by =</span> institution) <span class="sc">|&gt;</span></span>
+<span id="cb15-15"><a href="#cb15-15" aria-hidden="true" tabindex="-1"></a>  <span class="fu">arrange</span>(<span class="fu">desc</span>(documents)) <span class="sc">|&gt;</span></span>
+<span id="cb15-16"><a href="#cb15-16" aria-hidden="true" tabindex="-1"></a>  <span class="fu">slice_head</span>(<span class="at">n =</span> <span class="dv">8</span>) <span class="sc">|&gt;</span></span>
+<span id="cb15-17"><a href="#cb15-17" aria-hidden="true" tabindex="-1"></a>  knitr<span class="sc">::</span><span class="fu">kable</span>()</span></code></pre></div>
+<div class="cell-output-display">
+<table class="caption-top">
+<thead>
+<tr class="header">
+<th style="text-align: left;">institution</th>
+<th style="text-align: right;">references</th>
+<th style="text-align: right;">documents</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">ECB</td>
+<td style="text-align: right;">33</td>
+<td style="text-align: right;">16</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">NGFS</td>
+<td style="text-align: right;">27</td>
+<td style="text-align: right;">13</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">IEA</td>
+<td style="text-align: right;">10</td>
+<td style="text-align: right;">8</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">IPCC</td>
+<td style="text-align: right;">9</td>
+<td style="text-align: right;">8</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">European Commission</td>
+<td style="text-align: right;">12</td>
+<td style="text-align: right;">8</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">OECD</td>
+<td style="text-align: right;">16</td>
+<td style="text-align: right;">7</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Bank of England</td>
+<td style="text-align: right;">7</td>
+<td style="text-align: right;">6</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Basel Committee on Banking Supervision</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">5</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<p>The table of documents and works is now a citation dataset. Two documents that cite the same works are linked, and so are two works cited together: the package <a href="https://agoutsmedt.github.io/biblionetwork/">biblionetwork</a> computes both kinds of links.</p>
+<h2 id="a-model-trained-for-grey-literature">A model trained for grey literature</h2>
+<p>This vignette uses the parser model shipped with anystyle, so that anyone can get the same result. We have trained another one, <a href="https://codeberg.org/agoutsmedt/anystyle_training"><code>anystyle_grey_v1</code></a>, for the references that central banks and international organisations cite. On 183 references of grey literature, drawn at random and judged by hand, the share with every word in the right field goes from 64.2% with the model of anystyle to 85.8% with this one, before any cleaning (+21.7 points, 95% interval 12.7 to 30.2). The larger database from which our sample comes is parsed with it.</p>
+<p><code>download_model()</code> downloads it from <a href="https://doi.org/10.5281/zenodo.25690568">Zenodo</a> and checks the file. It replaces the model used in step 1; the other steps stay the same:</p>
+<div class="cell" data-original.code="[&quot;parsed &lt;- parse_ref_to_df(&quot;,&quot;  references$text,&quot;,&quot;  doc = references$doc,&quot;,&quot;  clean = FALSE,&quot;,&quot;  score = TRUE,&quot;,&quot;  parser_model = download_model()&quot;,&quot;)&quot;]">
+<div class="sourceCode cell-code" id="cb16"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb16-1"><a href="#cb16-1" aria-hidden="true" tabindex="-1"></a>parsed <span class="ot">&lt;-</span> <span class="fu">parse_ref_to_df</span>(</span>
+<span id="cb16-2"><a href="#cb16-2" aria-hidden="true" tabindex="-1"></a>  references<span class="sc">$</span>text,</span>
+<span id="cb16-3"><a href="#cb16-3" aria-hidden="true" tabindex="-1"></a>  <span class="at">doc =</span> references<span class="sc">$</span>doc,</span>
+<span id="cb16-4"><a href="#cb16-4" aria-hidden="true" tabindex="-1"></a>  <span class="at">clean =</span> <span class="cn">FALSE</span>,</span>
+<span id="cb16-5"><a href="#cb16-5" aria-hidden="true" tabindex="-1"></a>  <span class="at">score =</span> <span class="cn">TRUE</span>,</span>
+<span id="cb16-6"><a href="#cb16-6" aria-hidden="true" tabindex="-1"></a>  <span class="at">parser_model =</span> <span class="fu">download_model</span>()</span>
+<span id="cb16-7"><a href="#cb16-7" aria-hidden="true" tabindex="-1"></a>)</span></code></pre></div>
+</div>
+<h2 id="to-go-further">To go further</h2>
+<ul>
+<li><code>find_ref_to_df()</code> starts from PDFs, and <code>split_ref()</code> from a bibliography in one block.</li>
+<li>The <a href="https://agoutsmedt.codeberg.page/anystyler/">articles of the website</a> show the whole path from PDFs, and measure the quality of the parsing.</li>
+</ul>
+
+
+
+
+
+</body></html>

@@ -1,0 +1,18 @@
+Barro, R. J., & Gordon, D. B. (1983). Rules, discretion and reputation in a model of monetary policy. Journal of Monetary Economics, 12(1), 101–121. https://doi.org/10.1016/0304-3932(83)90051-X
+Béland, D. (2009). Ideas, institutions, and policy change. Journal of European Public Policy, 16(5), 701–718.
+Best, J. (2018). Technocratic exceptionalism: Monetary policy and the fear of democracy. International Political Sociology, 12(4), 328–345.
+Carpenter, D. P. (2010). Reputation and power: Organizational image and pharmaceutical regulation at the FDA. Princeton University Press.
+Denny, M. J., & Spirling, A. (2018). Text preprocessing for unsupervised learning: Why it matters, when it misleads, and what to do about it. Political Analysis, 26(2), 168–189. https://doi.org/10.1017/pan.2017.44
+Dietsch, P., Claveau, F., & Fontan, C. (2018). Do central banks serve the people? Polity Press.
+Epstein, G. A. (2005). Financialization and the world economy. Edward Elgar Publishing.
+Ferrara, F. M. (2019). The battle of ideas on the euro crisis: Evidence from ECB inter-meeting speeches. Journal of European Public Policy, 27(10), 1463–1486. https://doi.org/10.1080/13501763.2019.1670231
+Gabor, D., & Ban, C. (2016). Banking on bonds: The new links between states and markets. Journal of Common Market Studies, 54(3), 617–635.
+Grimmer, J., Roberts, M. E., & Stewart, B. M. (2022). Text as data: A new framework for machine learning and the social sciences. Princeton University Press.
+Hall, P. A., & Franzese, R. J. (1998). Mixed signals: Central bank independence, coordinated wage bargaining, and European Monetary Union. International Organization, 52(3), 505–535. https://doi.org/10.1162/002081898550644
+Heipertz, M., & Verdun, A. (2010). Ruling Europe: The politics of the Stability and Growth Pact. Cambridge University Press.
+Kydland, F. E., & Prescott, E. C. (1977). Rules rather than discretion: The inconsistency of optimal plans. Journal of Political Economy, 85(3), 473–491.
+Mair, P. (2013). Ruling the void: The hollowing of Western democracy. Verso.
+McNamara, K. (2002). Rational fictions: Central bank independence and the social logic of delegation. West European Politics, 25(1), 47–76.
+Moschella, M., Pinto, L., & Martocchia Diodati, N. (2020). Let's speak more? How the ECB responds to public contestation. Journal of European Public Policy, 27(3), 400–418.
+Schmidt, V. A. (2018). Reinterpreting the rules 'by stealth' in times of crisis: A discursive institutionalist analysis of the European Central Bank and the European Commission. In Europe's union in crisis (pp. 118–138). Routledge.
+Verdun, A. (1999). The role of the Delors Committee in the creation of EMU: An epistemic community? Journal of European Public Policy, 6(2), 308–328. https://doi.org/10.1080/135017699343739

@@ -1,0 +1,9 @@
+bibentry(
+  bibtype = "Manual",
+  title = "anystyleR: Find, Parse and Clean Bibliographic References with anystyle",
+  author = person("Aurélien", "Goutsmedt"),
+  year = 2026,
+  note = paste("R package version", meta$Version),
+  url = "https://codeberg.org/agoutsmedt/anystyleR",
+  header = "To cite anystyleR in publications use:"
+)
