@@ -29,12 +29,11 @@ Encoding: UTF-8
 Language: en-GB
 Roxygen: list(markdown = TRUE)
 Suggests: ggplot2, knitr, quarto, testthat (>= 3.0.0), withr
-VignetteBuilder: quarto
 Config/Needs/website: scales, tidyr
 Config/testthat/edition: 3
 Config/roxygen2/version: 8.1.2
 NeedsCompilation: no
-Packaged: 2026-12-30 10:08:52 UTC; agoutsmedt
 Author: Aurélien Goutsmedt [cre, aut, cph] (ORCID:
     <https://orcid.org/0000-0002-3788-7237>)
 Maintainer: Aurélien Goutsmedt <aurelien.goutsmedt@ichec.be>
+Packaged: 2026-12-30 10:36:02 UTC; agoutsmedt
